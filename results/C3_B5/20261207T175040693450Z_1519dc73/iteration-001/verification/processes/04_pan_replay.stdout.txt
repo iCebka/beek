@@ -1,0 +1,1617 @@
+  1:	proc  0 (:init:) /home/satt/icebka/usfq/thesis/repo/here-beek/Kivi/temp/beek_c3_b5_20261207T175040693450Z_1519dc73_i001/3/main.pml:10 (state 1)	[nodes[1].cpu = 64]
+  2:	proc  0 (:init:) /home/satt/icebka/usfq/thesis/repo/here-beek/Kivi/temp/beek_c3_b5_20261207T175040693450Z_1519dc73_i001/3/main.pml:11 (state 2)	[nodes[1].memory = 64]
+  3:	proc  0 (:init:) /home/satt/icebka/usfq/thesis/repo/here-beek/Kivi/temp/beek_c3_b5_20261207T175040693450Z_1519dc73_i001/3/main.pml:12 (state 3)	[nodes[1].cpuLeft = 24]
+  4:	proc  0 (:init:) /home/satt/icebka/usfq/thesis/repo/here-beek/Kivi/temp/beek_c3_b5_20261207T175040693450Z_1519dc73_i001/3/main.pml:13 (state 4)	[nodes[1].memLeft = 24]
+  5:	proc  0 (:init:) /home/satt/icebka/usfq/thesis/repo/here-beek/Kivi/temp/beek_c3_b5_20261207T175040693450Z_1519dc73_i001/3/main.pml:14 (state 5)	[nodes[1].numPod = 5]
+  6:	proc  0 (:init:) /home/satt/icebka/usfq/thesis/repo/here-beek/Kivi/temp/beek_c3_b5_20261207T175040693450Z_1519dc73_i001/3/main.pml:15 (state 6)	[nodes[1].status = 1]
+  7:	proc  0 (:init:) /home/satt/icebka/usfq/thesis/repo/here-beek/Kivi/temp/beek_c3_b5_20261207T175040693450Z_1519dc73_i001/3/main.pml:16 (state 7)	[nodes[1].maintained = 0]
+  8:	proc  0 (:init:) /home/satt/icebka/usfq/thesis/repo/here-beek/Kivi/temp/beek_c3_b5_20261207T175040693450Z_1519dc73_i001/3/main.pml:17 (state 8)	[nodes[2].cpu = 64]
+  9:	proc  0 (:init:) /home/satt/icebka/usfq/thesis/repo/here-beek/Kivi/temp/beek_c3_b5_20261207T175040693450Z_1519dc73_i001/3/main.pml:18 (state 9)	[nodes[2].memory = 64]
+ 10:	proc  0 (:init:) /home/satt/icebka/usfq/thesis/repo/here-beek/Kivi/temp/beek_c3_b5_20261207T175040693450Z_1519dc73_i001/3/main.pml:19 (state 10)	[nodes[2].cpuLeft = 32]
+ 11:	proc  0 (:init:) /home/satt/icebka/usfq/thesis/repo/here-beek/Kivi/temp/beek_c3_b5_20261207T175040693450Z_1519dc73_i001/3/main.pml:20 (state 11)	[nodes[2].memLeft = 32]
+ 12:	proc  0 (:init:) /home/satt/icebka/usfq/thesis/repo/here-beek/Kivi/temp/beek_c3_b5_20261207T175040693450Z_1519dc73_i001/3/main.pml:21 (state 12)	[nodes[2].numPod = 4]
+ 13:	proc  0 (:init:) /home/satt/icebka/usfq/thesis/repo/here-beek/Kivi/temp/beek_c3_b5_20261207T175040693450Z_1519dc73_i001/3/main.pml:22 (state 13)	[nodes[2].status = 1]
+ 14:	proc  0 (:init:) /home/satt/icebka/usfq/thesis/repo/here-beek/Kivi/temp/beek_c3_b5_20261207T175040693450Z_1519dc73_i001/3/main.pml:23 (state 14)	[nodes[2].maintained = 0]
+ 15:	proc  0 (:init:) /home/satt/icebka/usfq/thesis/repo/here-beek/Kivi/temp/beek_c3_b5_20261207T175040693450Z_1519dc73_i001/3/main.pml:24 (state 15)	[nodes[3].cpu = 64]
+ 16:	proc  0 (:init:) /home/satt/icebka/usfq/thesis/repo/here-beek/Kivi/temp/beek_c3_b5_20261207T175040693450Z_1519dc73_i001/3/main.pml:25 (state 16)	[nodes[3].memory = 64]
+ 17:	proc  0 (:init:) /home/satt/icebka/usfq/thesis/repo/here-beek/Kivi/temp/beek_c3_b5_20261207T175040693450Z_1519dc73_i001/3/main.pml:26 (state 17)	[nodes[3].cpuLeft = 24]
+ 18:	proc  0 (:init:) /home/satt/icebka/usfq/thesis/repo/here-beek/Kivi/temp/beek_c3_b5_20261207T175040693450Z_1519dc73_i001/3/main.pml:27 (state 18)	[nodes[3].memLeft = 24]
+ 19:	proc  0 (:init:) /home/satt/icebka/usfq/thesis/repo/here-beek/Kivi/temp/beek_c3_b5_20261207T175040693450Z_1519dc73_i001/3/main.pml:28 (state 19)	[nodes[3].numPod = 5]
+ 20:	proc  0 (:init:) /home/satt/icebka/usfq/thesis/repo/here-beek/Kivi/temp/beek_c3_b5_20261207T175040693450Z_1519dc73_i001/3/main.pml:29 (state 20)	[nodes[3].status = 1]
+ 21:	proc  0 (:init:) /home/satt/icebka/usfq/thesis/repo/here-beek/Kivi/temp/beek_c3_b5_20261207T175040693450Z_1519dc73_i001/3/main.pml:30 (state 21)	[nodes[3].maintained = 0]
+ 22:	proc  0 (:init:) /home/satt/icebka/usfq/thesis/repo/here-beek/Kivi/temp/beek_c3_b5_20261207T175040693450Z_1519dc73_i001/3/main.pml:31 (state 22)	[pods[1].loc = 1]
+ 23:	proc  0 (:init:) /home/satt/icebka/usfq/thesis/repo/here-beek/Kivi/temp/beek_c3_b5_20261207T175040693450Z_1519dc73_i001/3/main.pml:32 (state 23)	[pods[1].workloadType = 1]
+ 24:	proc  0 (:init:) /home/satt/icebka/usfq/thesis/repo/here-beek/Kivi/temp/beek_c3_b5_20261207T175040693450Z_1519dc73_i001/3/main.pml:33 (state 24)	[pods[1].workloadId = 1]
+ 25:	proc  0 (:init:) /home/satt/icebka/usfq/thesis/repo/here-beek/Kivi/temp/beek_c3_b5_20261207T175040693450Z_1519dc73_i001/3/main.pml:34 (state 25)	[pods[1].podTemplateId = 1]
+ 26:	proc  0 (:init:) /home/satt/icebka/usfq/thesis/repo/here-beek/Kivi/temp/beek_c3_b5_20261207T175040693450Z_1519dc73_i001/3/main.pml:35 (state 26)	[pods[1].status = 1]
+ 27:	proc  0 (:init:) /home/satt/icebka/usfq/thesis/repo/here-beek/Kivi/temp/beek_c3_b5_20261207T175040693450Z_1519dc73_i001/3/main.pml:36 (state 27)	[pods[1].curCpuIndex = 1]
+ 28:	proc  0 (:init:) /home/satt/icebka/usfq/thesis/repo/here-beek/Kivi/temp/beek_c3_b5_20261207T175040693450Z_1519dc73_i001/3/main.pml:37 (state 28)	[pods[1].startTime = 0]
+ 29:	proc  0 (:init:) /home/satt/icebka/usfq/thesis/repo/here-beek/Kivi/temp/beek_c3_b5_20261207T175040693450Z_1519dc73_i001/3/main.pml:38 (state 29)	[pods[2].loc = 1]
+ 30:	proc  0 (:init:) /home/satt/icebka/usfq/thesis/repo/here-beek/Kivi/temp/beek_c3_b5_20261207T175040693450Z_1519dc73_i001/3/main.pml:39 (state 30)	[pods[2].workloadType = 1]
+ 31:	proc  0 (:init:) /home/satt/icebka/usfq/thesis/repo/here-beek/Kivi/temp/beek_c3_b5_20261207T175040693450Z_1519dc73_i001/3/main.pml:40 (state 31)	[pods[2].workloadId = 1]
+ 32:	proc  0 (:init:) /home/satt/icebka/usfq/thesis/repo/here-beek/Kivi/temp/beek_c3_b5_20261207T175040693450Z_1519dc73_i001/3/main.pml:41 (state 32)	[pods[2].podTemplateId = 1]
+ 33:	proc  0 (:init:) /home/satt/icebka/usfq/thesis/repo/here-beek/Kivi/temp/beek_c3_b5_20261207T175040693450Z_1519dc73_i001/3/main.pml:42 (state 33)	[pods[2].status = 1]
+ 34:	proc  0 (:init:) /home/satt/icebka/usfq/thesis/repo/here-beek/Kivi/temp/beek_c3_b5_20261207T175040693450Z_1519dc73_i001/3/main.pml:43 (state 34)	[pods[2].curCpuIndex = 1]
+ 35:	proc  0 (:init:) /home/satt/icebka/usfq/thesis/repo/here-beek/Kivi/temp/beek_c3_b5_20261207T175040693450Z_1519dc73_i001/3/main.pml:44 (state 35)	[pods[2].startTime = 0]
+ 36:	proc  0 (:init:) /home/satt/icebka/usfq/thesis/repo/here-beek/Kivi/temp/beek_c3_b5_20261207T175040693450Z_1519dc73_i001/3/main.pml:45 (state 36)	[pods[3].loc = 1]
+ 37:	proc  0 (:init:) /home/satt/icebka/usfq/thesis/repo/here-beek/Kivi/temp/beek_c3_b5_20261207T175040693450Z_1519dc73_i001/3/main.pml:46 (state 37)	[pods[3].workloadType = 1]
+ 38:	proc  0 (:init:) /home/satt/icebka/usfq/thesis/repo/here-beek/Kivi/temp/beek_c3_b5_20261207T175040693450Z_1519dc73_i001/3/main.pml:47 (state 38)	[pods[3].workloadId = 1]
+ 39:	proc  0 (:init:) /home/satt/icebka/usfq/thesis/repo/here-beek/Kivi/temp/beek_c3_b5_20261207T175040693450Z_1519dc73_i001/3/main.pml:48 (state 39)	[pods[3].podTemplateId = 1]
+ 40:	proc  0 (:init:) /home/satt/icebka/usfq/thesis/repo/here-beek/Kivi/temp/beek_c3_b5_20261207T175040693450Z_1519dc73_i001/3/main.pml:49 (state 40)	[pods[3].status = 1]
+ 41:	proc  0 (:init:) /home/satt/icebka/usfq/thesis/repo/here-beek/Kivi/temp/beek_c3_b5_20261207T175040693450Z_1519dc73_i001/3/main.pml:50 (state 41)	[pods[3].curCpuIndex = 1]
+ 42:	proc  0 (:init:) /home/satt/icebka/usfq/thesis/repo/here-beek/Kivi/temp/beek_c3_b5_20261207T175040693450Z_1519dc73_i001/3/main.pml:51 (state 42)	[pods[3].startTime = 0]
+ 43:	proc  0 (:init:) /home/satt/icebka/usfq/thesis/repo/here-beek/Kivi/temp/beek_c3_b5_20261207T175040693450Z_1519dc73_i001/3/main.pml:52 (state 43)	[pods[4].loc = 1]
+ 44:	proc  0 (:init:) /home/satt/icebka/usfq/thesis/repo/here-beek/Kivi/temp/beek_c3_b5_20261207T175040693450Z_1519dc73_i001/3/main.pml:53 (state 44)	[pods[4].workloadType = 1]
+ 45:	proc  0 (:init:) /home/satt/icebka/usfq/thesis/repo/here-beek/Kivi/temp/beek_c3_b5_20261207T175040693450Z_1519dc73_i001/3/main.pml:54 (state 45)	[pods[4].workloadId = 1]
+ 46:	proc  0 (:init:) /home/satt/icebka/usfq/thesis/repo/here-beek/Kivi/temp/beek_c3_b5_20261207T175040693450Z_1519dc73_i001/3/main.pml:55 (state 46)	[pods[4].podTemplateId = 1]
+ 47:	proc  0 (:init:) /home/satt/icebka/usfq/thesis/repo/here-beek/Kivi/temp/beek_c3_b5_20261207T175040693450Z_1519dc73_i001/3/main.pml:56 (state 47)	[pods[4].status = 1]
+ 48:	proc  0 (:init:) /home/satt/icebka/usfq/thesis/repo/here-beek/Kivi/temp/beek_c3_b5_20261207T175040693450Z_1519dc73_i001/3/main.pml:57 (state 48)	[pods[4].curCpuIndex = 1]
+ 49:	proc  0 (:init:) /home/satt/icebka/usfq/thesis/repo/here-beek/Kivi/temp/beek_c3_b5_20261207T175040693450Z_1519dc73_i001/3/main.pml:58 (state 49)	[pods[4].startTime = 0]
+ 50:	proc  0 (:init:) /home/satt/icebka/usfq/thesis/repo/here-beek/Kivi/temp/beek_c3_b5_20261207T175040693450Z_1519dc73_i001/3/main.pml:59 (state 50)	[pods[5].loc = 1]
+ 51:	proc  0 (:init:) /home/satt/icebka/usfq/thesis/repo/here-beek/Kivi/temp/beek_c3_b5_20261207T175040693450Z_1519dc73_i001/3/main.pml:60 (state 51)	[pods[5].workloadType = 1]
+ 52:	proc  0 (:init:) /home/satt/icebka/usfq/thesis/repo/here-beek/Kivi/temp/beek_c3_b5_20261207T175040693450Z_1519dc73_i001/3/main.pml:61 (state 52)	[pods[5].workloadId = 1]
+ 53:	proc  0 (:init:) /home/satt/icebka/usfq/thesis/repo/here-beek/Kivi/temp/beek_c3_b5_20261207T175040693450Z_1519dc73_i001/3/main.pml:62 (state 53)	[pods[5].podTemplateId = 1]
+ 54:	proc  0 (:init:) /home/satt/icebka/usfq/thesis/repo/here-beek/Kivi/temp/beek_c3_b5_20261207T175040693450Z_1519dc73_i001/3/main.pml:63 (state 54)	[pods[5].status = 1]
+ 55:	proc  0 (:init:) /home/satt/icebka/usfq/thesis/repo/here-beek/Kivi/temp/beek_c3_b5_20261207T175040693450Z_1519dc73_i001/3/main.pml:64 (state 55)	[pods[5].curCpuIndex = 1]
+ 56:	proc  0 (:init:) /home/satt/icebka/usfq/thesis/repo/here-beek/Kivi/temp/beek_c3_b5_20261207T175040693450Z_1519dc73_i001/3/main.pml:65 (state 56)	[pods[5].startTime = 0]
+ 57:	proc  0 (:init:) /home/satt/icebka/usfq/thesis/repo/here-beek/Kivi/temp/beek_c3_b5_20261207T175040693450Z_1519dc73_i001/3/main.pml:66 (state 57)	[pods[6].loc = 2]
+ 58:	proc  0 (:init:) /home/satt/icebka/usfq/thesis/repo/here-beek/Kivi/temp/beek_c3_b5_20261207T175040693450Z_1519dc73_i001/3/main.pml:67 (state 58)	[pods[6].workloadType = 1]
+ 59:	proc  0 (:init:) /home/satt/icebka/usfq/thesis/repo/here-beek/Kivi/temp/beek_c3_b5_20261207T175040693450Z_1519dc73_i001/3/main.pml:68 (state 59)	[pods[6].workloadId = 1]
+ 60:	proc  0 (:init:) /home/satt/icebka/usfq/thesis/repo/here-beek/Kivi/temp/beek_c3_b5_20261207T175040693450Z_1519dc73_i001/3/main.pml:69 (state 60)	[pods[6].podTemplateId = 1]
+ 61:	proc  0 (:init:) /home/satt/icebka/usfq/thesis/repo/here-beek/Kivi/temp/beek_c3_b5_20261207T175040693450Z_1519dc73_i001/3/main.pml:70 (state 61)	[pods[6].status = 1]
+ 62:	proc  0 (:init:) /home/satt/icebka/usfq/thesis/repo/here-beek/Kivi/temp/beek_c3_b5_20261207T175040693450Z_1519dc73_i001/3/main.pml:71 (state 62)	[pods[6].curCpuIndex = 1]
+ 63:	proc  0 (:init:) /home/satt/icebka/usfq/thesis/repo/here-beek/Kivi/temp/beek_c3_b5_20261207T175040693450Z_1519dc73_i001/3/main.pml:72 (state 63)	[pods[6].startTime = 0]
+ 64:	proc  0 (:init:) /home/satt/icebka/usfq/thesis/repo/here-beek/Kivi/temp/beek_c3_b5_20261207T175040693450Z_1519dc73_i001/3/main.pml:73 (state 64)	[pods[7].loc = 2]
+ 65:	proc  0 (:init:) /home/satt/icebka/usfq/thesis/repo/here-beek/Kivi/temp/beek_c3_b5_20261207T175040693450Z_1519dc73_i001/3/main.pml:74 (state 65)	[pods[7].workloadType = 1]
+ 66:	proc  0 (:init:) /home/satt/icebka/usfq/thesis/repo/here-beek/Kivi/temp/beek_c3_b5_20261207T175040693450Z_1519dc73_i001/3/main.pml:75 (state 66)	[pods[7].workloadId = 1]
+ 67:	proc  0 (:init:) /home/satt/icebka/usfq/thesis/repo/here-beek/Kivi/temp/beek_c3_b5_20261207T175040693450Z_1519dc73_i001/3/main.pml:76 (state 67)	[pods[7].podTemplateId = 1]
+ 68:	proc  0 (:init:) /home/satt/icebka/usfq/thesis/repo/here-beek/Kivi/temp/beek_c3_b5_20261207T175040693450Z_1519dc73_i001/3/main.pml:77 (state 68)	[pods[7].status = 1]
+ 69:	proc  0 (:init:) /home/satt/icebka/usfq/thesis/repo/here-beek/Kivi/temp/beek_c3_b5_20261207T175040693450Z_1519dc73_i001/3/main.pml:78 (state 69)	[pods[7].curCpuIndex = 1]
+ 70:	proc  0 (:init:) /home/satt/icebka/usfq/thesis/repo/here-beek/Kivi/temp/beek_c3_b5_20261207T175040693450Z_1519dc73_i001/3/main.pml:79 (state 70)	[pods[7].startTime = 0]
+ 71:	proc  0 (:init:) /home/satt/icebka/usfq/thesis/repo/here-beek/Kivi/temp/beek_c3_b5_20261207T175040693450Z_1519dc73_i001/3/main.pml:80 (state 71)	[pods[8].loc = 2]
+ 72:	proc  0 (:init:) /home/satt/icebka/usfq/thesis/repo/here-beek/Kivi/temp/beek_c3_b5_20261207T175040693450Z_1519dc73_i001/3/main.pml:81 (state 72)	[pods[8].workloadType = 1]
+ 73:	proc  0 (:init:) /home/satt/icebka/usfq/thesis/repo/here-beek/Kivi/temp/beek_c3_b5_20261207T175040693450Z_1519dc73_i001/3/main.pml:82 (state 73)	[pods[8].workloadId = 1]
+ 74:	proc  0 (:init:) /home/satt/icebka/usfq/thesis/repo/here-beek/Kivi/temp/beek_c3_b5_20261207T175040693450Z_1519dc73_i001/3/main.pml:83 (state 74)	[pods[8].podTemplateId = 1]
+ 75:	proc  0 (:init:) /home/satt/icebka/usfq/thesis/repo/here-beek/Kivi/temp/beek_c3_b5_20261207T175040693450Z_1519dc73_i001/3/main.pml:84 (state 75)	[pods[8].status = 1]
+ 76:	proc  0 (:init:) /home/satt/icebka/usfq/thesis/repo/here-beek/Kivi/temp/beek_c3_b5_20261207T175040693450Z_1519dc73_i001/3/main.pml:85 (state 76)	[pods[8].curCpuIndex = 1]
+ 77:	proc  0 (:init:) /home/satt/icebka/usfq/thesis/repo/here-beek/Kivi/temp/beek_c3_b5_20261207T175040693450Z_1519dc73_i001/3/main.pml:86 (state 77)	[pods[8].startTime = 0]
+ 78:	proc  0 (:init:) /home/satt/icebka/usfq/thesis/repo/here-beek/Kivi/temp/beek_c3_b5_20261207T175040693450Z_1519dc73_i001/3/main.pml:87 (state 78)	[pods[9].loc = 2]
+ 79:	proc  0 (:init:) /home/satt/icebka/usfq/thesis/repo/here-beek/Kivi/temp/beek_c3_b5_20261207T175040693450Z_1519dc73_i001/3/main.pml:88 (state 79)	[pods[9].workloadType = 1]
+ 80:	proc  0 (:init:) /home/satt/icebka/usfq/thesis/repo/here-beek/Kivi/temp/beek_c3_b5_20261207T175040693450Z_1519dc73_i001/3/main.pml:89 (state 80)	[pods[9].workloadId = 1]
+ 81:	proc  0 (:init:) /home/satt/icebka/usfq/thesis/repo/here-beek/Kivi/temp/beek_c3_b5_20261207T175040693450Z_1519dc73_i001/3/main.pml:90 (state 81)	[pods[9].podTemplateId = 1]
+ 82:	proc  0 (:init:) /home/satt/icebka/usfq/thesis/repo/here-beek/Kivi/temp/beek_c3_b5_20261207T175040693450Z_1519dc73_i001/3/main.pml:91 (state 82)	[pods[9].status = 1]
+ 83:	proc  0 (:init:) /home/satt/icebka/usfq/thesis/repo/here-beek/Kivi/temp/beek_c3_b5_20261207T175040693450Z_1519dc73_i001/3/main.pml:92 (state 83)	[pods[9].curCpuIndex = 1]
+ 84:	proc  0 (:init:) /home/satt/icebka/usfq/thesis/repo/here-beek/Kivi/temp/beek_c3_b5_20261207T175040693450Z_1519dc73_i001/3/main.pml:93 (state 84)	[pods[9].startTime = 0]
+ 85:	proc  0 (:init:) /home/satt/icebka/usfq/thesis/repo/here-beek/Kivi/temp/beek_c3_b5_20261207T175040693450Z_1519dc73_i001/3/main.pml:94 (state 85)	[pods[10].loc = 3]
+ 86:	proc  0 (:init:) /home/satt/icebka/usfq/thesis/repo/here-beek/Kivi/temp/beek_c3_b5_20261207T175040693450Z_1519dc73_i001/3/main.pml:95 (state 86)	[pods[10].workloadType = 1]
+ 87:	proc  0 (:init:) /home/satt/icebka/usfq/thesis/repo/here-beek/Kivi/temp/beek_c3_b5_20261207T175040693450Z_1519dc73_i001/3/main.pml:96 (state 87)	[pods[10].workloadId = 1]
+ 88:	proc  0 (:init:) /home/satt/icebka/usfq/thesis/repo/here-beek/Kivi/temp/beek_c3_b5_20261207T175040693450Z_1519dc73_i001/3/main.pml:97 (state 88)	[pods[10].podTemplateId = 1]
+ 89:	proc  0 (:init:) /home/satt/icebka/usfq/thesis/repo/here-beek/Kivi/temp/beek_c3_b5_20261207T175040693450Z_1519dc73_i001/3/main.pml:98 (state 89)	[pods[10].status = 1]
+ 90:	proc  0 (:init:) /home/satt/icebka/usfq/thesis/repo/here-beek/Kivi/temp/beek_c3_b5_20261207T175040693450Z_1519dc73_i001/3/main.pml:99 (state 90)	[pods[10].curCpuIndex = 1]
+ 91:	proc  0 (:init:) /home/satt/icebka/usfq/thesis/repo/here-beek/Kivi/temp/beek_c3_b5_20261207T175040693450Z_1519dc73_i001/3/main.pml:100 (state 91)	[pods[10].startTime = 0]
+ 92:	proc  0 (:init:) /home/satt/icebka/usfq/thesis/repo/here-beek/Kivi/temp/beek_c3_b5_20261207T175040693450Z_1519dc73_i001/3/main.pml:101 (state 92)	[pods[11].loc = 3]
+ 93:	proc  0 (:init:) /home/satt/icebka/usfq/thesis/repo/here-beek/Kivi/temp/beek_c3_b5_20261207T175040693450Z_1519dc73_i001/3/main.pml:102 (state 93)	[pods[11].workloadType = 1]
+ 94:	proc  0 (:init:) /home/satt/icebka/usfq/thesis/repo/here-beek/Kivi/temp/beek_c3_b5_20261207T175040693450Z_1519dc73_i001/3/main.pml:103 (state 94)	[pods[11].workloadId = 1]
+ 95:	proc  0 (:init:) /home/satt/icebka/usfq/thesis/repo/here-beek/Kivi/temp/beek_c3_b5_20261207T175040693450Z_1519dc73_i001/3/main.pml:104 (state 95)	[pods[11].podTemplateId = 1]
+ 96:	proc  0 (:init:) /home/satt/icebka/usfq/thesis/repo/here-beek/Kivi/temp/beek_c3_b5_20261207T175040693450Z_1519dc73_i001/3/main.pml:105 (state 96)	[pods[11].status = 1]
+ 97:	proc  0 (:init:) /home/satt/icebka/usfq/thesis/repo/here-beek/Kivi/temp/beek_c3_b5_20261207T175040693450Z_1519dc73_i001/3/main.pml:106 (state 97)	[pods[11].curCpuIndex = 1]
+ 98:	proc  0 (:init:) /home/satt/icebka/usfq/thesis/repo/here-beek/Kivi/temp/beek_c3_b5_20261207T175040693450Z_1519dc73_i001/3/main.pml:107 (state 98)	[pods[11].startTime = 0]
+ 99:	proc  0 (:init:) /home/satt/icebka/usfq/thesis/repo/here-beek/Kivi/temp/beek_c3_b5_20261207T175040693450Z_1519dc73_i001/3/main.pml:108 (state 99)	[pods[12].loc = 3]
+100:	proc  0 (:init:) /home/satt/icebka/usfq/thesis/repo/here-beek/Kivi/temp/beek_c3_b5_20261207T175040693450Z_1519dc73_i001/3/main.pml:109 (state 100)	[pods[12].workloadType = 1]
+101:	proc  0 (:init:) /home/satt/icebka/usfq/thesis/repo/here-beek/Kivi/temp/beek_c3_b5_20261207T175040693450Z_1519dc73_i001/3/main.pml:110 (state 101)	[pods[12].workloadId = 1]
+102:	proc  0 (:init:) /home/satt/icebka/usfq/thesis/repo/here-beek/Kivi/temp/beek_c3_b5_20261207T175040693450Z_1519dc73_i001/3/main.pml:111 (state 102)	[pods[12].podTemplateId = 1]
+103:	proc  0 (:init:) /home/satt/icebka/usfq/thesis/repo/here-beek/Kivi/temp/beek_c3_b5_20261207T175040693450Z_1519dc73_i001/3/main.pml:112 (state 103)	[pods[12].status = 1]
+104:	proc  0 (:init:) /home/satt/icebka/usfq/thesis/repo/here-beek/Kivi/temp/beek_c3_b5_20261207T175040693450Z_1519dc73_i001/3/main.pml:113 (state 104)	[pods[12].curCpuIndex = 1]
+105:	proc  0 (:init:) /home/satt/icebka/usfq/thesis/repo/here-beek/Kivi/temp/beek_c3_b5_20261207T175040693450Z_1519dc73_i001/3/main.pml:114 (state 105)	[pods[12].startTime = 0]
+106:	proc  0 (:init:) /home/satt/icebka/usfq/thesis/repo/here-beek/Kivi/temp/beek_c3_b5_20261207T175040693450Z_1519dc73_i001/3/main.pml:115 (state 106)	[pods[13].loc = 3]
+107:	proc  0 (:init:) /home/satt/icebka/usfq/thesis/repo/here-beek/Kivi/temp/beek_c3_b5_20261207T175040693450Z_1519dc73_i001/3/main.pml:116 (state 107)	[pods[13].workloadType = 1]
+108:	proc  0 (:init:) /home/satt/icebka/usfq/thesis/repo/here-beek/Kivi/temp/beek_c3_b5_20261207T175040693450Z_1519dc73_i001/3/main.pml:117 (state 108)	[pods[13].workloadId = 1]
+109:	proc  0 (:init:) /home/satt/icebka/usfq/thesis/repo/here-beek/Kivi/temp/beek_c3_b5_20261207T175040693450Z_1519dc73_i001/3/main.pml:118 (state 109)	[pods[13].podTemplateId = 1]
+110:	proc  0 (:init:) /home/satt/icebka/usfq/thesis/repo/here-beek/Kivi/temp/beek_c3_b5_20261207T175040693450Z_1519dc73_i001/3/main.pml:119 (state 110)	[pods[13].status = 1]
+111:	proc  0 (:init:) /home/satt/icebka/usfq/thesis/repo/here-beek/Kivi/temp/beek_c3_b5_20261207T175040693450Z_1519dc73_i001/3/main.pml:120 (state 111)	[pods[13].curCpuIndex = 1]
+112:	proc  0 (:init:) /home/satt/icebka/usfq/thesis/repo/here-beek/Kivi/temp/beek_c3_b5_20261207T175040693450Z_1519dc73_i001/3/main.pml:121 (state 112)	[pods[13].startTime = 0]
+113:	proc  0 (:init:) /home/satt/icebka/usfq/thesis/repo/here-beek/Kivi/temp/beek_c3_b5_20261207T175040693450Z_1519dc73_i001/3/main.pml:122 (state 113)	[pods[14].loc = 3]
+114:	proc  0 (:init:) /home/satt/icebka/usfq/thesis/repo/here-beek/Kivi/temp/beek_c3_b5_20261207T175040693450Z_1519dc73_i001/3/main.pml:123 (state 114)	[pods[14].workloadType = 1]
+115:	proc  0 (:init:) /home/satt/icebka/usfq/thesis/repo/here-beek/Kivi/temp/beek_c3_b5_20261207T175040693450Z_1519dc73_i001/3/main.pml:124 (state 115)	[pods[14].workloadId = 1]
+116:	proc  0 (:init:) /home/satt/icebka/usfq/thesis/repo/here-beek/Kivi/temp/beek_c3_b5_20261207T175040693450Z_1519dc73_i001/3/main.pml:125 (state 116)	[pods[14].podTemplateId = 1]
+117:	proc  0 (:init:) /home/satt/icebka/usfq/thesis/repo/here-beek/Kivi/temp/beek_c3_b5_20261207T175040693450Z_1519dc73_i001/3/main.pml:126 (state 117)	[pods[14].status = 1]
+118:	proc  0 (:init:) /home/satt/icebka/usfq/thesis/repo/here-beek/Kivi/temp/beek_c3_b5_20261207T175040693450Z_1519dc73_i001/3/main.pml:127 (state 118)	[pods[14].curCpuIndex = 1]
+119:	proc  0 (:init:) /home/satt/icebka/usfq/thesis/repo/here-beek/Kivi/temp/beek_c3_b5_20261207T175040693450Z_1519dc73_i001/3/main.pml:128 (state 119)	[pods[14].startTime = 0]
+120:	proc  0 (:init:) /home/satt/icebka/usfq/thesis/repo/here-beek/Kivi/temp/beek_c3_b5_20261207T175040693450Z_1519dc73_i001/3/main.pml:129 (state 120)	[pods[15].loc = 4]
+121:	proc  0 (:init:) /home/satt/icebka/usfq/thesis/repo/here-beek/Kivi/temp/beek_c3_b5_20261207T175040693450Z_1519dc73_i001/3/main.pml:130 (state 121)	[pods[15].workloadType = 1]
+122:	proc  0 (:init:) /home/satt/icebka/usfq/thesis/repo/here-beek/Kivi/temp/beek_c3_b5_20261207T175040693450Z_1519dc73_i001/3/main.pml:131 (state 122)	[pods[15].workloadId = 1]
+123:	proc  0 (:init:) /home/satt/icebka/usfq/thesis/repo/here-beek/Kivi/temp/beek_c3_b5_20261207T175040693450Z_1519dc73_i001/3/main.pml:132 (state 123)	[pods[15].podTemplateId = 1]
+124:	proc  0 (:init:) /home/satt/icebka/usfq/thesis/repo/here-beek/Kivi/temp/beek_c3_b5_20261207T175040693450Z_1519dc73_i001/3/main.pml:133 (state 124)	[pods[15].status = 0]
+125:	proc  0 (:init:) /home/satt/icebka/usfq/thesis/repo/here-beek/Kivi/temp/beek_c3_b5_20261207T175040693450Z_1519dc73_i001/3/main.pml:134 (state 125)	[pods[15].curCpuIndex = 1]
+126:	proc  0 (:init:) /home/satt/icebka/usfq/thesis/repo/here-beek/Kivi/temp/beek_c3_b5_20261207T175040693450Z_1519dc73_i001/3/main.pml:135 (state 126)	[pods[15].startTime = 0]
+127:	proc  0 (:init:) /home/satt/icebka/usfq/thesis/repo/here-beek/Kivi/temp/beek_c3_b5_20261207T175040693450Z_1519dc73_i001/3/main.pml:136 (state 127)	[d[1].name = 19]
+128:	proc  0 (:init:) /home/satt/icebka/usfq/thesis/repo/here-beek/Kivi/temp/beek_c3_b5_20261207T175040693450Z_1519dc73_i001/3/main.pml:137 (state 128)	[d[1].status = 1]
+129:	proc  0 (:init:) /home/satt/icebka/usfq/thesis/repo/here-beek/Kivi/temp/beek_c3_b5_20261207T175040693450Z_1519dc73_i001/3/main.pml:138 (state 129)	[d[1].curVersion = 0]
+130:	proc  0 (:init:) /home/satt/icebka/usfq/thesis/repo/here-beek/Kivi/temp/beek_c3_b5_20261207T175040693450Z_1519dc73_i001/3/main.pml:139 (state 130)	[d[1].replicaSets[0].deploymentId = 1]
+131:	proc  0 (:init:) /home/satt/icebka/usfq/thesis/repo/here-beek/Kivi/temp/beek_c3_b5_20261207T175040693450Z_1519dc73_i001/3/main.pml:140 (state 131)	[d[1].replicaSets[0].replicas = 14]
+132:	proc  0 (:init:) /home/satt/icebka/usfq/thesis/repo/here-beek/Kivi/temp/beek_c3_b5_20261207T175040693450Z_1519dc73_i001/3/main.pml:141 (state 132)	[d[1].replicaSets[0].specReplicas = 14]
+133:	proc  0 (:init:) /home/satt/icebka/usfq/thesis/repo/here-beek/Kivi/temp/beek_c3_b5_20261207T175040693450Z_1519dc73_i001/3/main.pml:142 (state 133)	[d[1].replicaSets[0].version = 0]
+134:	proc  0 (:init:) /home/satt/icebka/usfq/thesis/repo/here-beek/Kivi/temp/beek_c3_b5_20261207T175040693450Z_1519dc73_i001/3/main.pml:143 (state 134)	[d[1].replicaSets[0].podIds[0] = 1]
+135:	proc  0 (:init:) /home/satt/icebka/usfq/thesis/repo/here-beek/Kivi/temp/beek_c3_b5_20261207T175040693450Z_1519dc73_i001/3/main.pml:144 (state 135)	[d[1].replicaSets[0].podIds[1] = 2]
+136:	proc  0 (:init:) /home/satt/icebka/usfq/thesis/repo/here-beek/Kivi/temp/beek_c3_b5_20261207T175040693450Z_1519dc73_i001/3/main.pml:145 (state 136)	[d[1].replicaSets[0].podIds[2] = 3]
+137:	proc  0 (:init:) /home/satt/icebka/usfq/thesis/repo/here-beek/Kivi/temp/beek_c3_b5_20261207T175040693450Z_1519dc73_i001/3/main.pml:146 (state 137)	[d[1].replicaSets[0].podIds[3] = 4]
+138:	proc  0 (:init:) /home/satt/icebka/usfq/thesis/repo/here-beek/Kivi/temp/beek_c3_b5_20261207T175040693450Z_1519dc73_i001/3/main.pml:147 (state 138)	[d[1].replicaSets[0].podIds[4] = 5]
+139:	proc  0 (:init:) /home/satt/icebka/usfq/thesis/repo/here-beek/Kivi/temp/beek_c3_b5_20261207T175040693450Z_1519dc73_i001/3/main.pml:148 (state 139)	[d[1].replicaSets[0].podIds[5] = 6]
+140:	proc  0 (:init:) /home/satt/icebka/usfq/thesis/repo/here-beek/Kivi/temp/beek_c3_b5_20261207T175040693450Z_1519dc73_i001/3/main.pml:149 (state 140)	[d[1].replicaSets[0].podIds[6] = 7]
+141:	proc  0 (:init:) /home/satt/icebka/usfq/thesis/repo/here-beek/Kivi/temp/beek_c3_b5_20261207T175040693450Z_1519dc73_i001/3/main.pml:150 (state 141)	[d[1].replicaSets[0].podIds[7] = 8]
+142:	proc  0 (:init:) /home/satt/icebka/usfq/thesis/repo/here-beek/Kivi/temp/beek_c3_b5_20261207T175040693450Z_1519dc73_i001/3/main.pml:151 (state 142)	[d[1].replicaSets[0].podIds[8] = 9]
+143:	proc  0 (:init:) /home/satt/icebka/usfq/thesis/repo/here-beek/Kivi/temp/beek_c3_b5_20261207T175040693450Z_1519dc73_i001/3/main.pml:152 (state 143)	[d[1].replicaSets[0].podIds[9] = 10]
+144:	proc  0 (:init:) /home/satt/icebka/usfq/thesis/repo/here-beek/Kivi/temp/beek_c3_b5_20261207T175040693450Z_1519dc73_i001/3/main.pml:153 (state 144)	[d[1].replicaSets[0].podIds[10] = 11]
+145:	proc  0 (:init:) /home/satt/icebka/usfq/thesis/repo/here-beek/Kivi/temp/beek_c3_b5_20261207T175040693450Z_1519dc73_i001/3/main.pml:154 (state 145)	[d[1].replicaSets[0].podIds[11] = 12]
+146:	proc  0 (:init:) /home/satt/icebka/usfq/thesis/repo/here-beek/Kivi/temp/beek_c3_b5_20261207T175040693450Z_1519dc73_i001/3/main.pml:155 (state 146)	[d[1].replicaSets[0].podIds[12] = 13]
+147:	proc  0 (:init:) /home/satt/icebka/usfq/thesis/repo/here-beek/Kivi/temp/beek_c3_b5_20261207T175040693450Z_1519dc73_i001/3/main.pml:156 (state 147)	[d[1].replicaSets[0].podIds[13] = 14]
+148:	proc  0 (:init:) /home/satt/icebka/usfq/thesis/repo/here-beek/Kivi/temp/beek_c3_b5_20261207T175040693450Z_1519dc73_i001/3/main.pml:157 (state 148)	[d[1].replicaSets[1].deploymentId = 1]
+149:	proc  0 (:init:) /home/satt/icebka/usfq/thesis/repo/here-beek/Kivi/temp/beek_c3_b5_20261207T175040693450Z_1519dc73_i001/3/main.pml:158 (state 149)	[d[1].specReplicas = 14]
+150:	proc  0 (:init:) /home/satt/icebka/usfq/thesis/repo/here-beek/Kivi/temp/beek_c3_b5_20261207T175040693450Z_1519dc73_i001/3/main.pml:159 (state 150)	[d[1].replicas = 14]
+151:	proc  0 (:init:) /home/satt/icebka/usfq/thesis/repo/here-beek/Kivi/temp/beek_c3_b5_20261207T175040693450Z_1519dc73_i001/3/main.pml:160 (state 151)	[d[1].podTemplateId = 1]
+152:	proc  0 (:init:) /home/satt/icebka/usfq/thesis/repo/here-beek/Kivi/temp/beek_c3_b5_20261207T175040693450Z_1519dc73_i001/3/main.pml:161 (state 152)	[d[1].hpaSpec.isEnabled = 1]
+153:	proc  0 (:init:) /home/satt/icebka/usfq/thesis/repo/here-beek/Kivi/temp/beek_c3_b5_20261207T175040693450Z_1519dc73_i001/3/main.pml:162 (state 153)	[d[1].hpaSpec.numMetrics = 1]
+154:	proc  0 (:init:) /home/satt/icebka/usfq/thesis/repo/here-beek/Kivi/temp/beek_c3_b5_20261207T175040693450Z_1519dc73_i001/3/main.pml:163 (state 154)	[d[1].hpaSpec.metricNames[0] = 0]
+155:	proc  0 (:init:) /home/satt/icebka/usfq/thesis/repo/here-beek/Kivi/temp/beek_c3_b5_20261207T175040693450Z_1519dc73_i001/3/main.pml:164 (state 155)	[d[1].hpaSpec.metricTypes[0] = 1]
+156:	proc  0 (:init:) /home/satt/icebka/usfq/thesis/repo/here-beek/Kivi/temp/beek_c3_b5_20261207T175040693450Z_1519dc73_i001/3/main.pml:165 (state 156)	[d[1].hpaSpec.metricTargets[0] = 91]
+157:	proc  0 (:init:) /home/satt/icebka/usfq/thesis/repo/here-beek/Kivi/temp/beek_c3_b5_20261207T175040693450Z_1519dc73_i001/3/main.pml:166 (state 157)	[d[1].hpaSpec.minReplicas = 14]
+158:	proc  0 (:init:) /home/satt/icebka/usfq/thesis/repo/here-beek/Kivi/temp/beek_c3_b5_20261207T175040693450Z_1519dc73_i001/3/main.pml:167 (state 158)	[d[1].hpaSpec.maxReplicas = 15]
+159:	proc  0 (:init:) /home/satt/icebka/usfq/thesis/repo/here-beek/Kivi/temp/beek_c3_b5_20261207T175040693450Z_1519dc73_i001/3/main.pml:168 (state 159)	[d[1].maxSurge = 25]
+160:	proc  0 (:init:) /home/satt/icebka/usfq/thesis/repo/here-beek/Kivi/temp/beek_c3_b5_20261207T175040693450Z_1519dc73_i001/3/main.pml:169 (state 160)	[d[1].maxUnavailable = 25]
+161:	proc  0 (:init:) /home/satt/icebka/usfq/thesis/repo/here-beek/Kivi/temp/beek_c3_b5_20261207T175040693450Z_1519dc73_i001/3/main.pml:170 (state 161)	[d[1].strategy = 0]
+162:	proc  0 (:init:) /home/satt/icebka/usfq/thesis/repo/here-beek/Kivi/temp/beek_c3_b5_20261207T175040693450Z_1519dc73_i001/3/main.pml:171 (state 162)	[podTemplates[1].cpuRequested = 8]
+163:	proc  0 (:init:) /home/satt/icebka/usfq/thesis/repo/here-beek/Kivi/temp/beek_c3_b5_20261207T175040693450Z_1519dc73_i001/3/main.pml:172 (state 163)	[podTemplates[1].memRequested = 8]
+164:	proc  0 (:init:) /home/satt/icebka/usfq/thesis/repo/here-beek/Kivi/temp/beek_c3_b5_20261207T175040693450Z_1519dc73_i001/3/main.pml:173 (state 164)	[podTemplates[1].topoSpreadConstraints[0].maxSkew = 2]
+165:	proc  0 (:init:) /home/satt/icebka/usfq/thesis/repo/here-beek/Kivi/temp/beek_c3_b5_20261207T175040693450Z_1519dc73_i001/3/main.pml:174 (state 165)	[podTemplates[1].topoSpreadConstraints[0].topologyKey = 1]
+166:	proc  0 (:init:) /home/satt/icebka/usfq/thesis/repo/here-beek/Kivi/temp/beek_c3_b5_20261207T175040693450Z_1519dc73_i001/3/main.pml:175 (state 166)	[podTemplates[1].topoSpreadConstraints[0].whenUnsatisfiable = 0]
+167:	proc  0 (:init:) /home/satt/icebka/usfq/thesis/repo/here-beek/Kivi/temp/beek_c3_b5_20261207T175040693450Z_1519dc73_i001/3/main.pml:176 (state 167)	[podTemplates[1].topoSpreadConstraints[0].numMatchedLabel = 1]
+168:	proc  0 (:init:) /home/satt/icebka/usfq/thesis/repo/here-beek/Kivi/temp/beek_c3_b5_20261207T175040693450Z_1519dc73_i001/3/main.pml:177 (state 168)	[podTemplates[1].topoSpreadConstraints[0].nodeAffinityPolicy = 1]
+169:	proc  0 (:init:) /home/satt/icebka/usfq/thesis/repo/here-beek/Kivi/temp/beek_c3_b5_20261207T175040693450Z_1519dc73_i001/3/main.pml:178 (state 169)	[podTemplates[1].topoSpreadConstraints[0].nodeTaintsPolicy = 0]
+170:	proc  0 (:init:) /home/satt/icebka/usfq/thesis/repo/here-beek/Kivi/temp/beek_c3_b5_20261207T175040693450Z_1519dc73_i001/3/main.pml:179 (state 170)	[podTemplates[1].topoSpreadConstraints[0].minDomains = 1]
+171:	proc  0 (:init:) /home/satt/icebka/usfq/thesis/repo/here-beek/Kivi/temp/beek_c3_b5_20261207T175040693450Z_1519dc73_i001/3/main.pml:180 (state 171)	[podTemplates[1].topoSpreadConstraints[0].labelKey[0] = 2]
+172:	proc  0 (:init:) /home/satt/icebka/usfq/thesis/repo/here-beek/Kivi/temp/beek_c3_b5_20261207T175040693450Z_1519dc73_i001/3/main.pml:181 (state 172)	[podTemplates[1].topoSpreadConstraints[0].labelValue[0] = 1]
+173:	proc  0 (:init:) /home/satt/icebka/usfq/thesis/repo/here-beek/Kivi/temp/beek_c3_b5_20261207T175040693450Z_1519dc73_i001/3/main.pml:182 (state 173)	[podTemplates[1].topoSpreadConstraints[1].maxSkew = 1]
+174:	proc  0 (:init:) /home/satt/icebka/usfq/thesis/repo/here-beek/Kivi/temp/beek_c3_b5_20261207T175040693450Z_1519dc73_i001/3/main.pml:183 (state 174)	[podTemplates[1].topoSpreadConstraints[1].topologyKey = 0]
+175:	proc  0 (:init:) /home/satt/icebka/usfq/thesis/repo/here-beek/Kivi/temp/beek_c3_b5_20261207T175040693450Z_1519dc73_i001/3/main.pml:184 (state 175)	[podTemplates[1].topoSpreadConstraints[1].whenUnsatisfiable = 0]
+176:	proc  0 (:init:) /home/satt/icebka/usfq/thesis/repo/here-beek/Kivi/temp/beek_c3_b5_20261207T175040693450Z_1519dc73_i001/3/main.pml:185 (state 176)	[podTemplates[1].topoSpreadConstraints[1].numMatchedLabel = 1]
+177:	proc  0 (:init:) /home/satt/icebka/usfq/thesis/repo/here-beek/Kivi/temp/beek_c3_b5_20261207T175040693450Z_1519dc73_i001/3/main.pml:186 (state 177)	[podTemplates[1].topoSpreadConstraints[1].nodeAffinityPolicy = 1]
+178:	proc  0 (:init:) /home/satt/icebka/usfq/thesis/repo/here-beek/Kivi/temp/beek_c3_b5_20261207T175040693450Z_1519dc73_i001/3/main.pml:187 (state 178)	[podTemplates[1].topoSpreadConstraints[1].nodeTaintsPolicy = 0]
+179:	proc  0 (:init:) /home/satt/icebka/usfq/thesis/repo/here-beek/Kivi/temp/beek_c3_b5_20261207T175040693450Z_1519dc73_i001/3/main.pml:188 (state 179)	[podTemplates[1].topoSpreadConstraints[1].minDomains = 1]
+180:	proc  0 (:init:) /home/satt/icebka/usfq/thesis/repo/here-beek/Kivi/temp/beek_c3_b5_20261207T175040693450Z_1519dc73_i001/3/main.pml:189 (state 180)	[podTemplates[1].topoSpreadConstraints[1].labelKey[0] = 2]
+181:	proc  0 (:init:) /home/satt/icebka/usfq/thesis/repo/here-beek/Kivi/temp/beek_c3_b5_20261207T175040693450Z_1519dc73_i001/3/main.pml:190 (state 181)	[podTemplates[1].topoSpreadConstraints[1].labelValue[0] = 1]
+182:	proc  0 (:init:) /home/satt/icebka/usfq/thesis/repo/here-beek/Kivi/temp/beek_c3_b5_20261207T175040693450Z_1519dc73_i001/3/main.pml:191 (state 182)	[podTemplates[1].numTopoSpreadConstraints = 2]
+183:	proc  0 (:init:) /home/satt/icebka/usfq/thesis/repo/here-beek/Kivi/temp/beek_c3_b5_20261207T175040693450Z_1519dc73_i001/3/main.pml:192 (state 183)	[podTemplates[1].affinityRules[0].isRequired = 0]
+184:	proc  0 (:init:) /home/satt/icebka/usfq/thesis/repo/here-beek/Kivi/temp/beek_c3_b5_20261207T175040693450Z_1519dc73_i001/3/main.pml:193 (state 184)	[podTemplates[1].affinityRules[0].weight = 5]
+185:	proc  0 (:init:) /home/satt/icebka/usfq/thesis/repo/here-beek/Kivi/temp/beek_c3_b5_20261207T175040693450Z_1519dc73_i001/3/main.pml:194 (state 185)	[podTemplates[1].affinityRules[0].matchedNode[0] = 3]
+186:	proc  0 (:init:) /home/satt/icebka/usfq/thesis/repo/here-beek/Kivi/temp/beek_c3_b5_20261207T175040693450Z_1519dc73_i001/3/main.pml:195 (state 186)	[podTemplates[1].affinityRules[0].numMatchedNode = 1]
+187:	proc  0 (:init:) /home/satt/icebka/usfq/thesis/repo/here-beek/Kivi/temp/beek_c3_b5_20261207T175040693450Z_1519dc73_i001/3/main.pml:196 (state 187)	[podTemplates[1].numRules = 1]
+188:	proc  0 (:init:) /home/satt/icebka/usfq/thesis/repo/here-beek/Kivi/temp/beek_c3_b5_20261207T175040693450Z_1519dc73_i001/3/main.pml:197 (state 188)	[podTemplates[1].nodeName = 0]
+189:	proc  0 (:init:) /home/satt/icebka/usfq/thesis/repo/here-beek/Kivi/temp/beek_c3_b5_20261207T175040693450Z_1519dc73_i001/3/main.pml:198 (state 189)	[podTemplates[1].maxCpuChange = 0]
+190:	proc  0 (:init:) /home/satt/icebka/usfq/thesis/repo/here-beek/Kivi/temp/beek_c3_b5_20261207T175040693450Z_1519dc73_i001/3/main.pml:199 (state 190)	[podTemplates[1].labelKeyValue[0] = 0]
+191:	proc  0 (:init:) /home/satt/icebka/usfq/thesis/repo/here-beek/Kivi/temp/beek_c3_b5_20261207T175040693450Z_1519dc73_i001/3/main.pml:200 (state 191)	[podTemplates[1].labelKeyValue[1] = 0]
+192:	proc  0 (:init:) /home/satt/icebka/usfq/thesis/repo/here-beek/Kivi/temp/beek_c3_b5_20261207T175040693450Z_1519dc73_i001/3/main.pml:201 (state 192)	[podTemplates[1].labelKeyValue[2] = 1]
+193:	proc  0 (:init:) /home/satt/icebka/usfq/thesis/repo/here-beek/Kivi/temp/beek_c3_b5_20261207T175040693450Z_1519dc73_i001/3/main.pml:202 (state 193)	[nodesStable[1].name = 1]
+194:	proc  0 (:init:) /home/satt/icebka/usfq/thesis/repo/here-beek/Kivi/temp/beek_c3_b5_20261207T175040693450Z_1519dc73_i001/3/main.pml:203 (state 194)	[nodesStable[1].score = 0]
+195:	proc  0 (:init:) /home/satt/icebka/usfq/thesis/repo/here-beek/Kivi/temp/beek_c3_b5_20261207T175040693450Z_1519dc73_i001/3/main.pml:204 (state 195)	[nodesStable[1].curScore = 0]
+196:	proc  0 (:init:) /home/satt/icebka/usfq/thesis/repo/here-beek/Kivi/temp/beek_c3_b5_20261207T175040693450Z_1519dc73_i001/3/main.pml:205 (state 196)	[nodesStable[1].curAffinity = 0]
+197:	proc  0 (:init:) /home/satt/icebka/usfq/thesis/repo/here-beek/Kivi/temp/beek_c3_b5_20261207T175040693450Z_1519dc73_i001/3/main.pml:206 (state 197)	[nodesStable[1].curTaint = 0]
+198:	proc  0 (:init:) /home/satt/icebka/usfq/thesis/repo/here-beek/Kivi/temp/beek_c3_b5_20261207T175040693450Z_1519dc73_i001/3/main.pml:207 (state 198)	[nodesStable[1].labelKeyValue[0] = 1]
+199:	proc  0 (:init:) /home/satt/icebka/usfq/thesis/repo/here-beek/Kivi/temp/beek_c3_b5_20261207T175040693450Z_1519dc73_i001/3/main.pml:208 (state 199)	[nodesStable[1].labelKeyValue[1] = 1]
+200:	proc  0 (:init:) /home/satt/icebka/usfq/thesis/repo/here-beek/Kivi/temp/beek_c3_b5_20261207T175040693450Z_1519dc73_i001/3/main.pml:209 (state 200)	[nodesStable[1].labelKeyValue[2] = 0]
+201:	proc  0 (:init:) /home/satt/icebka/usfq/thesis/repo/here-beek/Kivi/temp/beek_c3_b5_20261207T175040693450Z_1519dc73_i001/3/main.pml:210 (state 201)	[nodesStable[2].name = 2]
+202:	proc  0 (:init:) /home/satt/icebka/usfq/thesis/repo/here-beek/Kivi/temp/beek_c3_b5_20261207T175040693450Z_1519dc73_i001/3/main.pml:211 (state 202)	[nodesStable[2].score = 0]
+203:	proc  0 (:init:) /home/satt/icebka/usfq/thesis/repo/here-beek/Kivi/temp/beek_c3_b5_20261207T175040693450Z_1519dc73_i001/3/main.pml:212 (state 203)	[nodesStable[2].curScore = 0]
+204:	proc  0 (:init:) /home/satt/icebka/usfq/thesis/repo/here-beek/Kivi/temp/beek_c3_b5_20261207T175040693450Z_1519dc73_i001/3/main.pml:213 (state 204)	[nodesStable[2].curAffinity = 0]
+205:	proc  0 (:init:) /home/satt/icebka/usfq/thesis/repo/here-beek/Kivi/temp/beek_c3_b5_20261207T175040693450Z_1519dc73_i001/3/main.pml:214 (state 205)	[nodesStable[2].curTaint = 0]
+206:	proc  0 (:init:) /home/satt/icebka/usfq/thesis/repo/here-beek/Kivi/temp/beek_c3_b5_20261207T175040693450Z_1519dc73_i001/3/main.pml:215 (state 206)	[nodesStable[2].labelKeyValue[0] = 1]
+207:	proc  0 (:init:) /home/satt/icebka/usfq/thesis/repo/here-beek/Kivi/temp/beek_c3_b5_20261207T175040693450Z_1519dc73_i001/3/main.pml:216 (state 207)	[nodesStable[2].labelKeyValue[1] = 2]
+208:	proc  0 (:init:) /home/satt/icebka/usfq/thesis/repo/here-beek/Kivi/temp/beek_c3_b5_20261207T175040693450Z_1519dc73_i001/3/main.pml:217 (state 208)	[nodesStable[2].labelKeyValue[2] = 0]
+209:	proc  0 (:init:) /home/satt/icebka/usfq/thesis/repo/here-beek/Kivi/temp/beek_c3_b5_20261207T175040693450Z_1519dc73_i001/3/main.pml:218 (state 209)	[nodesStable[3].name = 3]
+210:	proc  0 (:init:) /home/satt/icebka/usfq/thesis/repo/here-beek/Kivi/temp/beek_c3_b5_20261207T175040693450Z_1519dc73_i001/3/main.pml:219 (state 210)	[nodesStable[3].score = 0]
+211:	proc  0 (:init:) /home/satt/icebka/usfq/thesis/repo/here-beek/Kivi/temp/beek_c3_b5_20261207T175040693450Z_1519dc73_i001/3/main.pml:220 (state 211)	[nodesStable[3].curScore = 0]
+212:	proc  0 (:init:) /home/satt/icebka/usfq/thesis/repo/here-beek/Kivi/temp/beek_c3_b5_20261207T175040693450Z_1519dc73_i001/3/main.pml:221 (state 212)	[nodesStable[3].curAffinity = 0]
+213:	proc  0 (:init:) /home/satt/icebka/usfq/thesis/repo/here-beek/Kivi/temp/beek_c3_b5_20261207T175040693450Z_1519dc73_i001/3/main.pml:222 (state 213)	[nodesStable[3].curTaint = 0]
+214:	proc  0 (:init:) /home/satt/icebka/usfq/thesis/repo/here-beek/Kivi/temp/beek_c3_b5_20261207T175040693450Z_1519dc73_i001/3/main.pml:223 (state 214)	[nodesStable[3].labelKeyValue[0] = 2]
+215:	proc  0 (:init:) /home/satt/icebka/usfq/thesis/repo/here-beek/Kivi/temp/beek_c3_b5_20261207T175040693450Z_1519dc73_i001/3/main.pml:224 (state 215)	[nodesStable[3].labelKeyValue[1] = 3]
+216:	proc  0 (:init:) /home/satt/icebka/usfq/thesis/repo/here-beek/Kivi/temp/beek_c3_b5_20261207T175040693450Z_1519dc73_i001/3/main.pml:225 (state 216)	[nodesStable[3].labelKeyValue[2] = 0]
+217:	proc  0 (:init:) /home/satt/icebka/usfq/thesis/repo/here-beek/Kivi/temp/beek_c3_b5_20261207T175040693450Z_1519dc73_i001/3/main.pml:226 (state 217)	[podsStable[1].cpu = 8]
+218:	proc  0 (:init:) /home/satt/icebka/usfq/thesis/repo/here-beek/Kivi/temp/beek_c3_b5_20261207T175040693450Z_1519dc73_i001/3/main.pml:227 (state 218)	[podsStable[1].memory = 8]
+219:	proc  0 (:init:) /home/satt/icebka/usfq/thesis/repo/here-beek/Kivi/temp/beek_c3_b5_20261207T175040693450Z_1519dc73_i001/3/main.pml:228 (state 219)	[podsStable[1].important = 0]
+220:	proc  0 (:init:) /home/satt/icebka/usfq/thesis/repo/here-beek/Kivi/temp/beek_c3_b5_20261207T175040693450Z_1519dc73_i001/3/main.pml:229 (state 220)	[podsStable[1].score = 0]
+221:	proc  0 (:init:) /home/satt/icebka/usfq/thesis/repo/here-beek/Kivi/temp/beek_c3_b5_20261207T175040693450Z_1519dc73_i001/3/main.pml:230 (state 221)	[podsStable[1].labelKeyValue[0] = 0]
+222:	proc  0 (:init:) /home/satt/icebka/usfq/thesis/repo/here-beek/Kivi/temp/beek_c3_b5_20261207T175040693450Z_1519dc73_i001/3/main.pml:231 (state 222)	[podsStable[1].labelKeyValue[1] = 0]
+223:	proc  0 (:init:) /home/satt/icebka/usfq/thesis/repo/here-beek/Kivi/temp/beek_c3_b5_20261207T175040693450Z_1519dc73_i001/3/main.pml:232 (state 223)	[podsStable[1].labelKeyValue[2] = 1]
+224:	proc  0 (:init:) /home/satt/icebka/usfq/thesis/repo/here-beek/Kivi/temp/beek_c3_b5_20261207T175040693450Z_1519dc73_i001/3/main.pml:233 (state 224)	[podsStable[2].cpu = 8]
+225:	proc  0 (:init:) /home/satt/icebka/usfq/thesis/repo/here-beek/Kivi/temp/beek_c3_b5_20261207T175040693450Z_1519dc73_i001/3/main.pml:234 (state 225)	[podsStable[2].memory = 8]
+226:	proc  0 (:init:) /home/satt/icebka/usfq/thesis/repo/here-beek/Kivi/temp/beek_c3_b5_20261207T175040693450Z_1519dc73_i001/3/main.pml:235 (state 226)	[podsStable[2].important = 0]
+227:	proc  0 (:init:) /home/satt/icebka/usfq/thesis/repo/here-beek/Kivi/temp/beek_c3_b5_20261207T175040693450Z_1519dc73_i001/3/main.pml:236 (state 227)	[podsStable[2].score = 0]
+228:	proc  0 (:init:) /home/satt/icebka/usfq/thesis/repo/here-beek/Kivi/temp/beek_c3_b5_20261207T175040693450Z_1519dc73_i001/3/main.pml:237 (state 228)	[podsStable[2].labelKeyValue[0] = 0]
+229:	proc  0 (:init:) /home/satt/icebka/usfq/thesis/repo/here-beek/Kivi/temp/beek_c3_b5_20261207T175040693450Z_1519dc73_i001/3/main.pml:238 (state 229)	[podsStable[2].labelKeyValue[1] = 0]
+230:	proc  0 (:init:) /home/satt/icebka/usfq/thesis/repo/here-beek/Kivi/temp/beek_c3_b5_20261207T175040693450Z_1519dc73_i001/3/main.pml:239 (state 230)	[podsStable[2].labelKeyValue[2] = 1]
+231:	proc  0 (:init:) /home/satt/icebka/usfq/thesis/repo/here-beek/Kivi/temp/beek_c3_b5_20261207T175040693450Z_1519dc73_i001/3/main.pml:240 (state 231)	[podsStable[3].cpu = 8]
+232:	proc  0 (:init:) /home/satt/icebka/usfq/thesis/repo/here-beek/Kivi/temp/beek_c3_b5_20261207T175040693450Z_1519dc73_i001/3/main.pml:241 (state 232)	[podsStable[3].memory = 8]
+233:	proc  0 (:init:) /home/satt/icebka/usfq/thesis/repo/here-beek/Kivi/temp/beek_c3_b5_20261207T175040693450Z_1519dc73_i001/3/main.pml:242 (state 233)	[podsStable[3].important = 0]
+234:	proc  0 (:init:) /home/satt/icebka/usfq/thesis/repo/here-beek/Kivi/temp/beek_c3_b5_20261207T175040693450Z_1519dc73_i001/3/main.pml:243 (state 234)	[podsStable[3].score = 0]
+235:	proc  0 (:init:) /home/satt/icebka/usfq/thesis/repo/here-beek/Kivi/temp/beek_c3_b5_20261207T175040693450Z_1519dc73_i001/3/main.pml:244 (state 235)	[podsStable[3].labelKeyValue[0] = 0]
+236:	proc  0 (:init:) /home/satt/icebka/usfq/thesis/repo/here-beek/Kivi/temp/beek_c3_b5_20261207T175040693450Z_1519dc73_i001/3/main.pml:245 (state 236)	[podsStable[3].labelKeyValue[1] = 0]
+237:	proc  0 (:init:) /home/satt/icebka/usfq/thesis/repo/here-beek/Kivi/temp/beek_c3_b5_20261207T175040693450Z_1519dc73_i001/3/main.pml:246 (state 237)	[podsStable[3].labelKeyValue[2] = 1]
+238:	proc  0 (:init:) /home/satt/icebka/usfq/thesis/repo/here-beek/Kivi/temp/beek_c3_b5_20261207T175040693450Z_1519dc73_i001/3/main.pml:247 (state 238)	[podsStable[4].cpu = 8]
+239:	proc  0 (:init:) /home/satt/icebka/usfq/thesis/repo/here-beek/Kivi/temp/beek_c3_b5_20261207T175040693450Z_1519dc73_i001/3/main.pml:248 (state 239)	[podsStable[4].memory = 8]
+240:	proc  0 (:init:) /home/satt/icebka/usfq/thesis/repo/here-beek/Kivi/temp/beek_c3_b5_20261207T175040693450Z_1519dc73_i001/3/main.pml:249 (state 240)	[podsStable[4].important = 0]
+241:	proc  0 (:init:) /home/satt/icebka/usfq/thesis/repo/here-beek/Kivi/temp/beek_c3_b5_20261207T175040693450Z_1519dc73_i001/3/main.pml:250 (state 241)	[podsStable[4].score = 0]
+242:	proc  0 (:init:) /home/satt/icebka/usfq/thesis/repo/here-beek/Kivi/temp/beek_c3_b5_20261207T175040693450Z_1519dc73_i001/3/main.pml:251 (state 242)	[podsStable[4].labelKeyValue[0] = 0]
+243:	proc  0 (:init:) /home/satt/icebka/usfq/thesis/repo/here-beek/Kivi/temp/beek_c3_b5_20261207T175040693450Z_1519dc73_i001/3/main.pml:252 (state 243)	[podsStable[4].labelKeyValue[1] = 0]
+244:	proc  0 (:init:) /home/satt/icebka/usfq/thesis/repo/here-beek/Kivi/temp/beek_c3_b5_20261207T175040693450Z_1519dc73_i001/3/main.pml:253 (state 244)	[podsStable[4].labelKeyValue[2] = 1]
+245:	proc  0 (:init:) /home/satt/icebka/usfq/thesis/repo/here-beek/Kivi/temp/beek_c3_b5_20261207T175040693450Z_1519dc73_i001/3/main.pml:254 (state 245)	[podsStable[5].cpu = 8]
+246:	proc  0 (:init:) /home/satt/icebka/usfq/thesis/repo/here-beek/Kivi/temp/beek_c3_b5_20261207T175040693450Z_1519dc73_i001/3/main.pml:255 (state 246)	[podsStable[5].memory = 8]
+247:	proc  0 (:init:) /home/satt/icebka/usfq/thesis/repo/here-beek/Kivi/temp/beek_c3_b5_20261207T175040693450Z_1519dc73_i001/3/main.pml:256 (state 247)	[podsStable[5].important = 0]
+248:	proc  0 (:init:) /home/satt/icebka/usfq/thesis/repo/here-beek/Kivi/temp/beek_c3_b5_20261207T175040693450Z_1519dc73_i001/3/main.pml:257 (state 248)	[podsStable[5].score = 0]
+249:	proc  0 (:init:) /home/satt/icebka/usfq/thesis/repo/here-beek/Kivi/temp/beek_c3_b5_20261207T175040693450Z_1519dc73_i001/3/main.pml:258 (state 249)	[podsStable[5].labelKeyValue[0] = 0]
+250:	proc  0 (:init:) /home/satt/icebka/usfq/thesis/repo/here-beek/Kivi/temp/beek_c3_b5_20261207T175040693450Z_1519dc73_i001/3/main.pml:259 (state 250)	[podsStable[5].labelKeyValue[1] = 0]
+251:	proc  0 (:init:) /home/satt/icebka/usfq/thesis/repo/here-beek/Kivi/temp/beek_c3_b5_20261207T175040693450Z_1519dc73_i001/3/main.pml:260 (state 251)	[podsStable[5].labelKeyValue[2] = 1]
+252:	proc  0 (:init:) /home/satt/icebka/usfq/thesis/repo/here-beek/Kivi/temp/beek_c3_b5_20261207T175040693450Z_1519dc73_i001/3/main.pml:261 (state 252)	[podsStable[6].cpu = 8]
+253:	proc  0 (:init:) /home/satt/icebka/usfq/thesis/repo/here-beek/Kivi/temp/beek_c3_b5_20261207T175040693450Z_1519dc73_i001/3/main.pml:262 (state 253)	[podsStable[6].memory = 8]
+254:	proc  0 (:init:) /home/satt/icebka/usfq/thesis/repo/here-beek/Kivi/temp/beek_c3_b5_20261207T175040693450Z_1519dc73_i001/3/main.pml:263 (state 254)	[podsStable[6].important = 0]
+255:	proc  0 (:init:) /home/satt/icebka/usfq/thesis/repo/here-beek/Kivi/temp/beek_c3_b5_20261207T175040693450Z_1519dc73_i001/3/main.pml:264 (state 255)	[podsStable[6].score = 0]
+256:	proc  0 (:init:) /home/satt/icebka/usfq/thesis/repo/here-beek/Kivi/temp/beek_c3_b5_20261207T175040693450Z_1519dc73_i001/3/main.pml:265 (state 256)	[podsStable[6].labelKeyValue[0] = 0]
+257:	proc  0 (:init:) /home/satt/icebka/usfq/thesis/repo/here-beek/Kivi/temp/beek_c3_b5_20261207T175040693450Z_1519dc73_i001/3/main.pml:266 (state 257)	[podsStable[6].labelKeyValue[1] = 0]
+258:	proc  0 (:init:) /home/satt/icebka/usfq/thesis/repo/here-beek/Kivi/temp/beek_c3_b5_20261207T175040693450Z_1519dc73_i001/3/main.pml:267 (state 258)	[podsStable[6].labelKeyValue[2] = 1]
+259:	proc  0 (:init:) /home/satt/icebka/usfq/thesis/repo/here-beek/Kivi/temp/beek_c3_b5_20261207T175040693450Z_1519dc73_i001/3/main.pml:268 (state 259)	[podsStable[7].cpu = 8]
+260:	proc  0 (:init:) /home/satt/icebka/usfq/thesis/repo/here-beek/Kivi/temp/beek_c3_b5_20261207T175040693450Z_1519dc73_i001/3/main.pml:269 (state 260)	[podsStable[7].memory = 8]
+261:	proc  0 (:init:) /home/satt/icebka/usfq/thesis/repo/here-beek/Kivi/temp/beek_c3_b5_20261207T175040693450Z_1519dc73_i001/3/main.pml:270 (state 261)	[podsStable[7].important = 0]
+262:	proc  0 (:init:) /home/satt/icebka/usfq/thesis/repo/here-beek/Kivi/temp/beek_c3_b5_20261207T175040693450Z_1519dc73_i001/3/main.pml:271 (state 262)	[podsStable[7].score = 0]
+263:	proc  0 (:init:) /home/satt/icebka/usfq/thesis/repo/here-beek/Kivi/temp/beek_c3_b5_20261207T175040693450Z_1519dc73_i001/3/main.pml:272 (state 263)	[podsStable[7].labelKeyValue[0] = 0]
+264:	proc  0 (:init:) /home/satt/icebka/usfq/thesis/repo/here-beek/Kivi/temp/beek_c3_b5_20261207T175040693450Z_1519dc73_i001/3/main.pml:273 (state 264)	[podsStable[7].labelKeyValue[1] = 0]
+265:	proc  0 (:init:) /home/satt/icebka/usfq/thesis/repo/here-beek/Kivi/temp/beek_c3_b5_20261207T175040693450Z_1519dc73_i001/3/main.pml:274 (state 265)	[podsStable[7].labelKeyValue[2] = 1]
+266:	proc  0 (:init:) /home/satt/icebka/usfq/thesis/repo/here-beek/Kivi/temp/beek_c3_b5_20261207T175040693450Z_1519dc73_i001/3/main.pml:275 (state 266)	[podsStable[8].cpu = 8]
+267:	proc  0 (:init:) /home/satt/icebka/usfq/thesis/repo/here-beek/Kivi/temp/beek_c3_b5_20261207T175040693450Z_1519dc73_i001/3/main.pml:276 (state 267)	[podsStable[8].memory = 8]
+268:	proc  0 (:init:) /home/satt/icebka/usfq/thesis/repo/here-beek/Kivi/temp/beek_c3_b5_20261207T175040693450Z_1519dc73_i001/3/main.pml:277 (state 268)	[podsStable[8].important = 0]
+269:	proc  0 (:init:) /home/satt/icebka/usfq/thesis/repo/here-beek/Kivi/temp/beek_c3_b5_20261207T175040693450Z_1519dc73_i001/3/main.pml:278 (state 269)	[podsStable[8].score = 0]
+270:	proc  0 (:init:) /home/satt/icebka/usfq/thesis/repo/here-beek/Kivi/temp/beek_c3_b5_20261207T175040693450Z_1519dc73_i001/3/main.pml:279 (state 270)	[podsStable[8].labelKeyValue[0] = 0]
+271:	proc  0 (:init:) /home/satt/icebka/usfq/thesis/repo/here-beek/Kivi/temp/beek_c3_b5_20261207T175040693450Z_1519dc73_i001/3/main.pml:280 (state 271)	[podsStable[8].labelKeyValue[1] = 0]
+272:	proc  0 (:init:) /home/satt/icebka/usfq/thesis/repo/here-beek/Kivi/temp/beek_c3_b5_20261207T175040693450Z_1519dc73_i001/3/main.pml:281 (state 272)	[podsStable[8].labelKeyValue[2] = 1]
+273:	proc  0 (:init:) /home/satt/icebka/usfq/thesis/repo/here-beek/Kivi/temp/beek_c3_b5_20261207T175040693450Z_1519dc73_i001/3/main.pml:282 (state 273)	[podsStable[9].cpu = 8]
+274:	proc  0 (:init:) /home/satt/icebka/usfq/thesis/repo/here-beek/Kivi/temp/beek_c3_b5_20261207T175040693450Z_1519dc73_i001/3/main.pml:283 (state 274)	[podsStable[9].memory = 8]
+275:	proc  0 (:init:) /home/satt/icebka/usfq/thesis/repo/here-beek/Kivi/temp/beek_c3_b5_20261207T175040693450Z_1519dc73_i001/3/main.pml:284 (state 275)	[podsStable[9].important = 0]
+276:	proc  0 (:init:) /home/satt/icebka/usfq/thesis/repo/here-beek/Kivi/temp/beek_c3_b5_20261207T175040693450Z_1519dc73_i001/3/main.pml:285 (state 276)	[podsStable[9].score = 0]
+277:	proc  0 (:init:) /home/satt/icebka/usfq/thesis/repo/here-beek/Kivi/temp/beek_c3_b5_20261207T175040693450Z_1519dc73_i001/3/main.pml:286 (state 277)	[podsStable[9].labelKeyValue[0] = 0]
+278:	proc  0 (:init:) /home/satt/icebka/usfq/thesis/repo/here-beek/Kivi/temp/beek_c3_b5_20261207T175040693450Z_1519dc73_i001/3/main.pml:287 (state 278)	[podsStable[9].labelKeyValue[1] = 0]
+279:	proc  0 (:init:) /home/satt/icebka/usfq/thesis/repo/here-beek/Kivi/temp/beek_c3_b5_20261207T175040693450Z_1519dc73_i001/3/main.pml:288 (state 279)	[podsStable[9].labelKeyValue[2] = 1]
+280:	proc  0 (:init:) /home/satt/icebka/usfq/thesis/repo/here-beek/Kivi/temp/beek_c3_b5_20261207T175040693450Z_1519dc73_i001/3/main.pml:289 (state 280)	[podsStable[10].cpu = 8]
+281:	proc  0 (:init:) /home/satt/icebka/usfq/thesis/repo/here-beek/Kivi/temp/beek_c3_b5_20261207T175040693450Z_1519dc73_i001/3/main.pml:290 (state 281)	[podsStable[10].memory = 8]
+282:	proc  0 (:init:) /home/satt/icebka/usfq/thesis/repo/here-beek/Kivi/temp/beek_c3_b5_20261207T175040693450Z_1519dc73_i001/3/main.pml:291 (state 282)	[podsStable[10].important = 0]
+283:	proc  0 (:init:) /home/satt/icebka/usfq/thesis/repo/here-beek/Kivi/temp/beek_c3_b5_20261207T175040693450Z_1519dc73_i001/3/main.pml:292 (state 283)	[podsStable[10].score = 0]
+284:	proc  0 (:init:) /home/satt/icebka/usfq/thesis/repo/here-beek/Kivi/temp/beek_c3_b5_20261207T175040693450Z_1519dc73_i001/3/main.pml:293 (state 284)	[podsStable[10].labelKeyValue[0] = 0]
+285:	proc  0 (:init:) /home/satt/icebka/usfq/thesis/repo/here-beek/Kivi/temp/beek_c3_b5_20261207T175040693450Z_1519dc73_i001/3/main.pml:294 (state 285)	[podsStable[10].labelKeyValue[1] = 0]
+286:	proc  0 (:init:) /home/satt/icebka/usfq/thesis/repo/here-beek/Kivi/temp/beek_c3_b5_20261207T175040693450Z_1519dc73_i001/3/main.pml:295 (state 286)	[podsStable[10].labelKeyValue[2] = 1]
+287:	proc  0 (:init:) /home/satt/icebka/usfq/thesis/repo/here-beek/Kivi/temp/beek_c3_b5_20261207T175040693450Z_1519dc73_i001/3/main.pml:296 (state 287)	[podsStable[11].cpu = 8]
+288:	proc  0 (:init:) /home/satt/icebka/usfq/thesis/repo/here-beek/Kivi/temp/beek_c3_b5_20261207T175040693450Z_1519dc73_i001/3/main.pml:297 (state 288)	[podsStable[11].memory = 8]
+289:	proc  0 (:init:) /home/satt/icebka/usfq/thesis/repo/here-beek/Kivi/temp/beek_c3_b5_20261207T175040693450Z_1519dc73_i001/3/main.pml:298 (state 289)	[podsStable[11].important = 0]
+290:	proc  0 (:init:) /home/satt/icebka/usfq/thesis/repo/here-beek/Kivi/temp/beek_c3_b5_20261207T175040693450Z_1519dc73_i001/3/main.pml:299 (state 290)	[podsStable[11].score = 0]
+291:	proc  0 (:init:) /home/satt/icebka/usfq/thesis/repo/here-beek/Kivi/temp/beek_c3_b5_20261207T175040693450Z_1519dc73_i001/3/main.pml:300 (state 291)	[podsStable[11].labelKeyValue[0] = 0]
+292:	proc  0 (:init:) /home/satt/icebka/usfq/thesis/repo/here-beek/Kivi/temp/beek_c3_b5_20261207T175040693450Z_1519dc73_i001/3/main.pml:301 (state 292)	[podsStable[11].labelKeyValue[1] = 0]
+293:	proc  0 (:init:) /home/satt/icebka/usfq/thesis/repo/here-beek/Kivi/temp/beek_c3_b5_20261207T175040693450Z_1519dc73_i001/3/main.pml:302 (state 293)	[podsStable[11].labelKeyValue[2] = 1]
+294:	proc  0 (:init:) /home/satt/icebka/usfq/thesis/repo/here-beek/Kivi/temp/beek_c3_b5_20261207T175040693450Z_1519dc73_i001/3/main.pml:303 (state 294)	[podsStable[12].cpu = 8]
+295:	proc  0 (:init:) /home/satt/icebka/usfq/thesis/repo/here-beek/Kivi/temp/beek_c3_b5_20261207T175040693450Z_1519dc73_i001/3/main.pml:304 (state 295)	[podsStable[12].memory = 8]
+296:	proc  0 (:init:) /home/satt/icebka/usfq/thesis/repo/here-beek/Kivi/temp/beek_c3_b5_20261207T175040693450Z_1519dc73_i001/3/main.pml:305 (state 296)	[podsStable[12].important = 0]
+297:	proc  0 (:init:) /home/satt/icebka/usfq/thesis/repo/here-beek/Kivi/temp/beek_c3_b5_20261207T175040693450Z_1519dc73_i001/3/main.pml:306 (state 297)	[podsStable[12].score = 0]
+298:	proc  0 (:init:) /home/satt/icebka/usfq/thesis/repo/here-beek/Kivi/temp/beek_c3_b5_20261207T175040693450Z_1519dc73_i001/3/main.pml:307 (state 298)	[podsStable[12].labelKeyValue[0] = 0]
+299:	proc  0 (:init:) /home/satt/icebka/usfq/thesis/repo/here-beek/Kivi/temp/beek_c3_b5_20261207T175040693450Z_1519dc73_i001/3/main.pml:308 (state 299)	[podsStable[12].labelKeyValue[1] = 0]
+300:	proc  0 (:init:) /home/satt/icebka/usfq/thesis/repo/here-beek/Kivi/temp/beek_c3_b5_20261207T175040693450Z_1519dc73_i001/3/main.pml:309 (state 300)	[podsStable[12].labelKeyValue[2] = 1]
+301:	proc  0 (:init:) /home/satt/icebka/usfq/thesis/repo/here-beek/Kivi/temp/beek_c3_b5_20261207T175040693450Z_1519dc73_i001/3/main.pml:310 (state 301)	[podsStable[13].cpu = 8]
+302:	proc  0 (:init:) /home/satt/icebka/usfq/thesis/repo/here-beek/Kivi/temp/beek_c3_b5_20261207T175040693450Z_1519dc73_i001/3/main.pml:311 (state 302)	[podsStable[13].memory = 8]
+303:	proc  0 (:init:) /home/satt/icebka/usfq/thesis/repo/here-beek/Kivi/temp/beek_c3_b5_20261207T175040693450Z_1519dc73_i001/3/main.pml:312 (state 303)	[podsStable[13].important = 0]
+304:	proc  0 (:init:) /home/satt/icebka/usfq/thesis/repo/here-beek/Kivi/temp/beek_c3_b5_20261207T175040693450Z_1519dc73_i001/3/main.pml:313 (state 304)	[podsStable[13].score = 0]
+305:	proc  0 (:init:) /home/satt/icebka/usfq/thesis/repo/here-beek/Kivi/temp/beek_c3_b5_20261207T175040693450Z_1519dc73_i001/3/main.pml:314 (state 305)	[podsStable[13].labelKeyValue[0] = 0]
+306:	proc  0 (:init:) /home/satt/icebka/usfq/thesis/repo/here-beek/Kivi/temp/beek_c3_b5_20261207T175040693450Z_1519dc73_i001/3/main.pml:315 (state 306)	[podsStable[13].labelKeyValue[1] = 0]
+307:	proc  0 (:init:) /home/satt/icebka/usfq/thesis/repo/here-beek/Kivi/temp/beek_c3_b5_20261207T175040693450Z_1519dc73_i001/3/main.pml:316 (state 307)	[podsStable[13].labelKeyValue[2] = 1]
+308:	proc  0 (:init:) /home/satt/icebka/usfq/thesis/repo/here-beek/Kivi/temp/beek_c3_b5_20261207T175040693450Z_1519dc73_i001/3/main.pml:317 (state 308)	[podsStable[14].cpu = 8]
+309:	proc  0 (:init:) /home/satt/icebka/usfq/thesis/repo/here-beek/Kivi/temp/beek_c3_b5_20261207T175040693450Z_1519dc73_i001/3/main.pml:318 (state 309)	[podsStable[14].memory = 8]
+310:	proc  0 (:init:) /home/satt/icebka/usfq/thesis/repo/here-beek/Kivi/temp/beek_c3_b5_20261207T175040693450Z_1519dc73_i001/3/main.pml:319 (state 310)	[podsStable[14].important = 0]
+311:	proc  0 (:init:) /home/satt/icebka/usfq/thesis/repo/here-beek/Kivi/temp/beek_c3_b5_20261207T175040693450Z_1519dc73_i001/3/main.pml:320 (state 311)	[podsStable[14].score = 0]
+312:	proc  0 (:init:) /home/satt/icebka/usfq/thesis/repo/here-beek/Kivi/temp/beek_c3_b5_20261207T175040693450Z_1519dc73_i001/3/main.pml:321 (state 312)	[podsStable[14].labelKeyValue[0] = 0]
+313:	proc  0 (:init:) /home/satt/icebka/usfq/thesis/repo/here-beek/Kivi/temp/beek_c3_b5_20261207T175040693450Z_1519dc73_i001/3/main.pml:322 (state 313)	[podsStable[14].labelKeyValue[1] = 0]
+314:	proc  0 (:init:) /home/satt/icebka/usfq/thesis/repo/here-beek/Kivi/temp/beek_c3_b5_20261207T175040693450Z_1519dc73_i001/3/main.pml:323 (state 314)	[podsStable[14].labelKeyValue[2] = 1]
+315:	proc  0 (:init:) /home/satt/icebka/usfq/thesis/repo/here-beek/Kivi/temp/beek_c3_b5_20261207T175040693450Z_1519dc73_i001/3/main.pml:324 (state 315)	[podsStable[15].cpu = 8]
+316:	proc  0 (:init:) /home/satt/icebka/usfq/thesis/repo/here-beek/Kivi/temp/beek_c3_b5_20261207T175040693450Z_1519dc73_i001/3/main.pml:325 (state 316)	[podsStable[15].memory = 8]
+317:	proc  0 (:init:) /home/satt/icebka/usfq/thesis/repo/here-beek/Kivi/temp/beek_c3_b5_20261207T175040693450Z_1519dc73_i001/3/main.pml:326 (state 317)	[podsStable[15].important = 0]
+318:	proc  0 (:init:) /home/satt/icebka/usfq/thesis/repo/here-beek/Kivi/temp/beek_c3_b5_20261207T175040693450Z_1519dc73_i001/3/main.pml:327 (state 318)	[podsStable[15].score = 0]
+319:	proc  0 (:init:) /home/satt/icebka/usfq/thesis/repo/here-beek/Kivi/temp/beek_c3_b5_20261207T175040693450Z_1519dc73_i001/3/main.pml:331 (state 319)	[init_status = 1]
+320:	proc  0 (:init:) /home/satt/icebka/usfq/thesis/repo/here-beek/Kivi/temp/beek_c3_b5_20261207T175040693450Z_1519dc73_i001/3/main.pml:334 (state 320)	[i = 0]
+321:	proc  0 (:init:) /home/satt/icebka/usfq/thesis/repo/here-beek/Kivi/temp/beek_c3_b5_20261207T175040693450Z_1519dc73_i001/3/main.pml:334 (state 321)	[first_proc = 0]
+322:	proc  0 (:init:) /home/satt/icebka/usfq/thesis/repo/here-beek/Kivi/temp/beek_c3_b5_20261207T175040693450Z_1519dc73_i001/3/main.pml:335 (state 322)	[first_proc = 1]
+323:	proc  0 (:init:) /home/satt/icebka/usfq/thesis/repo/here-beek/Kivi/temp/beek_c3_b5_20261207T175040693450Z_1519dc73_i001/3/main.pml:338 (state 493)	[((first_proc==1))]
+324:	proc  0 (:init:) /home/satt/icebka/usfq/thesis/repo/here-beek/Kivi/temp/beek_c3_b5_20261207T175040693450Z_1519dc73_i001/3/main.pml:339 (state 324)	[(run deploymentController())]
+325:	proc  0 (:init:) /home/satt/icebka/usfq/thesis/repo/here-beek/Kivi/temp/beek_c3_b5_20261207T175040693450Z_1519dc73_i001/3/main.pml:340 (state 325)	[(run scheduler())]
+[**][Scheduler] Scheduler started.
+326:	proc  2 (scheduler) /home/satt/icebka/usfq/thesis/repo/here-beek/Kivi/temp/beek_c3_b5_20261207T175040693450Z_1519dc73_i001/3/main.pml:160 (state 1)	[printf('[**][Scheduler] Scheduler started.\n')]
+327:	proc  0 (:init:) /home/satt/icebka/usfq/thesis/repo/here-beek/Kivi/temp/beek_c3_b5_20261207T175040693450Z_1519dc73_i001/3/main.pml:342 (state 326)	[(run hpa())]
+328:	proc  0 (:init:) /home/satt/icebka/usfq/thesis/repo/here-beek/Kivi/temp/beek_c3_b5_20261207T175040693450Z_1519dc73_i001/3/main.pml:344 (state 327)	[(run nodeController())]
+[**][nodeController] Node controller started.
+329:	proc  4 (nodeController) /home/satt/icebka/usfq/thesis/repo/here-beek/Kivi/temp/beek_c3_b5_20261207T175040693450Z_1519dc73_i001/3/main.pml:10 (state 1)	[printf('[**][nodeController] Node controller started.\n')]
+330:	proc  0 (:init:) /home/satt/icebka/usfq/thesis/repo/here-beek/Kivi/temp/beek_c3_b5_20261207T175040693450Z_1519dc73_i001/3/main.pml:345 (state 328)	[(run kubelet())]
+[**]kubelet controller started.
+331:	proc  5 (kubelet) /home/satt/icebka/usfq/thesis/repo/here-beek/Kivi/temp/beek_c3_b5_20261207T175040693450Z_1519dc73_i001/3/main.pml:8 (state 1)	[printf('[**]kubelet controller started.\n')]
+332:	proc  0 (:init:) /home/satt/icebka/usfq/thesis/repo/here-beek/Kivi/temp/beek_c3_b5_20261207T175040693450Z_1519dc73_i001/3/main.pml:361 (state 329)	[(run checkBalanceNode(1))]
+333:	proc  0 (:init:) /home/satt/icebka/usfq/thesis/repo/here-beek/Kivi/temp/beek_c3_b5_20261207T175040693450Z_1519dc73_i001/3/main.pml:366 (state 330)	[i = 1]
+334:	proc  0 (:init:) /home/satt/icebka/usfq/thesis/repo/here-beek/Kivi/temp/beek_c3_b5_20261207T175040693450Z_1519dc73_i001/3/main.pml:366 (state 485)	[((i<=1))]
+[******] Printing queue: 1 0 
+335:	proc  0 (:init:) /home/satt/icebka/usfq/thesis/repo/here-beek/Kivi/temp/beek_c3_b5_20261207T175040693450Z_1519dc73_i001/3/main.pml:292 (state 406)	[D_STEP292]
+336:	proc  3 (hpa) /home/satt/icebka/usfq/thesis/repo/here-beek/Kivi/temp/beek_c3_b5_20261207T175040693450Z_1519dc73_i001/3/main.pml:219 (state 301)	[(((hpaIndex!=hpaTail)&&(((time-local_last_time)>=150)||((((sIndex==sTail)&&(kblIndex==kblTail))&&(dcIndex==dcTail))&&(ncIndex==ncTail)))))]
+[**][HPA] HPA working on deployment 1
+[******][HPA] curD 1, j 0, d[curD].curVersion 0, k 1, pods[k].status 1 
+[*****][HPA] Calculating metrics for pod 1 (status 1), totalReplicas 14
+[******][HPA] curD 1, j 1, d[curD].curVersion 0, k 2, pods[k].status 1 
+[*****][HPA] Calculating metrics for pod 2 (status 1), totalReplicas 14
+[******][HPA] curD 1, j 2, d[curD].curVersion 0, k 3, pods[k].status 1 
+[*****][HPA] Calculating metrics for pod 3 (status 1), totalReplicas 14
+[******][HPA] curD 1, j 3, d[curD].curVersion 0, k 4, pods[k].status 1 
+[*****][HPA] Calculating metrics for pod 4 (status 1), totalReplicas 14
+[******][HPA] curD 1, j 4, d[curD].curVersion 0, k 5, pods[k].status 1 
+[*****][HPA] Calculating metrics for pod 5 (status 1), totalReplicas 14
+[******][HPA] curD 1, j 5, d[curD].curVersion 0, k 6, pods[k].status 1 
+[*****][HPA] Calculating metrics for pod 6 (status 1), totalReplicas 14
+[******][HPA] curD 1, j 6, d[curD].curVersion 0, k 7, pods[k].status 1 
+[*****][HPA] Calculating metrics for pod 7 (status 1), totalReplicas 14
+[******][HPA] curD 1, j 7, d[curD].curVersion 0, k 8, pods[k].status 1 
+[*****][HPA] Calculating metrics for pod 8 (status 1), totalReplicas 14
+[******][HPA] curD 1, j 8, d[curD].curVersion 0, k 9, pods[k].status 1 
+[*****][HPA] Calculating metrics for pod 9 (status 1), totalReplicas 14
+[******][HPA] curD 1, j 9, d[curD].curVersion 0, k 10, pods[k].status 1 
+[*****][HPA] Calculating metrics for pod 10 (status 1), totalReplicas 14
+[******][HPA] curD 1, j 10, d[curD].curVersion 0, k 11, pods[k].status 1 
+[*****][HPA] Calculating metrics for pod 11 (status 1), totalReplicas 14
+[******][HPA] curD 1, j 11, d[curD].curVersion 0, k 12, pods[k].status 1 
+[*****][HPA] Calculating metrics for pod 12 (status 1), totalReplicas 14
+[******][HPA] curD 1, j 12, d[curD].curVersion 0, k 13, pods[k].status 1 
+[*****][HPA] Calculating metrics for pod 13 (status 1), totalReplicas 14
+[******][HPA] curD 1, j 13, d[curD].curVersion 0, k 14, pods[k].status 1 
+[*****][HPA] Calculating metrics for pod 14 (status 1), totalReplicas 14
+[****][HPA] Computing metric, metricsTotal is 112, requestTotal is 112
+[****][HPA] Computing metric, currentUsage is 100
+[**][HPA] Got new desiredReplicas 14, was 14
+[***][HPA] After normalizing, got new desiredReplicas 14, was 14
+[**][HPA] HPA finished on deployment 1
+[****]time 151, local_last_time 151
+337:	proc  3 (hpa) /home/satt/icebka/usfq/thesis/repo/here-beek/Kivi/temp/beek_c3_b5_20261207T175040693450Z_1519dc73_i001/3/main.pml:225 (state 297)	[D_STEP225]
+[******] Printing queue: 1 0 
+338:	proc  0 (:init:) /home/satt/icebka/usfq/thesis/repo/here-beek/Kivi/temp/beek_c3_b5_20261207T175040693450Z_1519dc73_i001/3/main.pml:292 (state 481)	[D_STEP292]
+339:	proc  0 (:init:) /home/satt/icebka/usfq/thesis/repo/here-beek/Kivi/temp/beek_c3_b5_20261207T175040693450Z_1519dc73_i001/3/main.pml:366 (state 482)	[i = (i+1)]
+340:	proc  0 (:init:) /home/satt/icebka/usfq/thesis/repo/here-beek/Kivi/temp/beek_c3_b5_20261207T175040693450Z_1519dc73_i001/3/main.pml:366 (state 485)	[else]
+341:	proc  0 (:init:) /home/satt/icebka/usfq/thesis/repo/here-beek/Kivi/temp/beek_c3_b5_20261207T175040693450Z_1519dc73_i001/3/main.pml:374 (state 491)	[((((((ncIndex==ncTail)&&(hpaTail==hpaIndex))&&(sIndex==sTail))&&(kblIndex==kblTail))&&(dcIndex==dcTail)))]
+342:	proc  0 (:init:) /home/satt/icebka/usfq/thesis/repo/here-beek/Kivi/temp/beek_c3_b5_20261207T175040693450Z_1519dc73_i001/3/main.pml:375 (state 489)	[(run eventCpuChange(1))]
+343:	proc  0 (:init:) /home/satt/icebka/usfq/thesis/repo/here-beek/Kivi/temp/beek_c3_b5_20261207T175040693450Z_1519dc73_i001/3/main.pml:377 (state 490)	[(1)]
+344:	proc  7 (eventCpuChange) -:63 (state 130)	[(((i<1)&&(((time-local_last_time)>=600)||(((((ncIndex==ncTail)&&(hpaTail==hpaIndex))&&(sIndex==sTail))&&(kblIndex==kblTail))&&(dcIndex==dcTail)))))]
+345:	proc  7 (eventCpuChange) -:67 (state 127)	[((d[targetDeployment].replicaSets[d[targetDeployment].curVersion].replicas!=0))]
+346:	proc  7 (eventCpuChange) -:69 (state 7)	[((index_selected<(d[targetDeployment].replicaSets[d[targetDeployment].curVersion].replicas-1)))]
+347:	proc  7 (eventCpuChange) -:69 (state 7)	[goto :b212]
+348:	proc  7 (eventCpuChange) -:70 (state 14)	[((cpu_change<6))]
+349:	proc  7 (eventCpuChange) -:70 (state 14)	[((cpu_change<6))]
+350:	proc  7 (eventCpuChange) -:70 (state 14)	[goto :b213]
+351:	proc  7 (eventCpuChange) -:71 (state 18)	[direction = 1]
+[**][eventCpuChange]Index 1 is selected
+[*][CPU Change] cpu_change; 2; 3; CPU change 3 on pod 2, now 11, and node 1, now 21
+[******] Printing queue: 1 1 0 
+352:	proc  7 (eventCpuChange) -:73 (state 126)	[D_STEP73]
+353:	proc  7 (eventCpuChange) -:63 (state 130)	[else]
+354:	proc  7 (eventCpuChange) -:0 (state 0)	[-end-]
+355:	proc  6 (checkBalanceNode) /home/satt/icebka/usfq/thesis/repo/here-beek/Kivi/temp/beek_c3_b5_20261207T175040693450Z_1519dc73_i001/3/main.pml:88 (state 61)	[(((init_status==1)&&(d[did].replicas>=d[did].specReplicas)))]
+356:	proc  3 (hpa) /home/satt/icebka/usfq/thesis/repo/here-beek/Kivi/temp/beek_c3_b5_20261207T175040693450Z_1519dc73_i001/3/main.pml:219 (state 298)	[(((hpaIndex!=hpaTail)&&(((time-local_last_time)>=150)||((((sIndex==sTail)&&(kblIndex==kblTail))&&(dcIndex==dcTail))&&(ncIndex==ncTail)))))]
+[**][HPA] HPA working on deployment 1
+[******][HPA] curD 1, j 0, d[curD].curVersion 0, k 1, pods[k].status 1 
+[*****][HPA] Calculating metrics for pod 1 (status 1), totalReplicas 14
+[******][HPA] curD 1, j 1, d[curD].curVersion 0, k 2, pods[k].status 1 
+[*****][HPA] Calculating metrics for pod 2 (status 1), totalReplicas 14
+[******][HPA] curD 1, j 2, d[curD].curVersion 0, k 3, pods[k].status 1 
+[*****][HPA] Calculating metrics for pod 3 (status 1), totalReplicas 14
+[******][HPA] curD 1, j 3, d[curD].curVersion 0, k 4, pods[k].status 1 
+[*****][HPA] Calculating metrics for pod 4 (status 1), totalReplicas 14
+[******][HPA] curD 1, j 4, d[curD].curVersion 0, k 5, pods[k].status 1 
+[*****][HPA] Calculating metrics for pod 5 (status 1), totalReplicas 14
+[******][HPA] curD 1, j 5, d[curD].curVersion 0, k 6, pods[k].status 1 
+[*****][HPA] Calculating metrics for pod 6 (status 1), totalReplicas 14
+[******][HPA] curD 1, j 6, d[curD].curVersion 0, k 7, pods[k].status 1 
+[*****][HPA] Calculating metrics for pod 7 (status 1), totalReplicas 14
+[******][HPA] curD 1, j 7, d[curD].curVersion 0, k 8, pods[k].status 1 
+[*****][HPA] Calculating metrics for pod 8 (status 1), totalReplicas 14
+[******][HPA] curD 1, j 8, d[curD].curVersion 0, k 9, pods[k].status 1 
+[*****][HPA] Calculating metrics for pod 9 (status 1), totalReplicas 14
+[******][HPA] curD 1, j 9, d[curD].curVersion 0, k 10, pods[k].status 1 
+[*****][HPA] Calculating metrics for pod 10 (status 1), totalReplicas 14
+[******][HPA] curD 1, j 10, d[curD].curVersion 0, k 11, pods[k].status 1 
+[*****][HPA] Calculating metrics for pod 11 (status 1), totalReplicas 14
+[******][HPA] curD 1, j 11, d[curD].curVersion 0, k 12, pods[k].status 1 
+[*****][HPA] Calculating metrics for pod 12 (status 1), totalReplicas 14
+[******][HPA] curD 1, j 12, d[curD].curVersion 0, k 13, pods[k].status 1 
+[*****][HPA] Calculating metrics for pod 13 (status 1), totalReplicas 14
+[******][HPA] curD 1, j 13, d[curD].curVersion 0, k 14, pods[k].status 1 
+[*****][HPA] Calculating metrics for pod 14 (status 1), totalReplicas 14
+[****][HPA] Computing metric, metricsTotal is 115, requestTotal is 112
+[****][HPA] Computing metric, currentUsage is 102
+[**][HPA] Exceed the HPA tolerence
+[****][HPA] Current curMetricType 1, currentUsage 102, metricsTotal 115, totalReplicas 14, curMetricTarget 91
+[**][HPA] Got new desiredReplicas 16, was 14
+[***][HPA] After normalizing, got new desiredReplicas 15, was 14
+[*][HPA]rescale; 1; 14; 15; Need to rescale, pod number change from 14 to 15
+[******] Printing queue: 1 0 
+[**][HPA] HPA finished on deployment 1
+[****]time 302, local_last_time 302
+357:	proc  3 (hpa) /home/satt/icebka/usfq/thesis/repo/here-beek/Kivi/temp/beek_c3_b5_20261207T175040693450Z_1519dc73_i001/3/main.pml:225 (state 297)	[D_STEP225]
+358:	proc  1 (deploymentController) /home/satt/icebka/usfq/thesis/repo/here-beek/Kivi/temp/beek_c3_b5_20261207T175040693450Z_1519dc73_i001/3/main.pml:227 (state 2025)	[(((dcIndex!=dcTail)&&(kblIndex==kblTail)))]
+[**][Deployment] Start to work on deployment 1
+[***][Deployment] replicas spec: 15, cur: 14, in creation: 0, in deletion: 0
+[*][Deployment] scale; 1; increase; 15; Too few replicas, need to create 1
+!!1
+!!1
+!!1
+!!1
+!!1
+!!1
+!!1
+!!1
+!!1
+!!1
+!!1
+!!1
+!!1
+!!1
+!!0
+[*][Deployment] create; 1; Adding a new pod 15 to deployment 1
+[******] Printing queue: 15 0 
+359:	proc  1 (deploymentController) /home/satt/icebka/usfq/thesis/repo/here-beek/Kivi/temp/beek_c3_b5_20261207T175040693450Z_1519dc73_i001/3/main.pml:238 (state 2021)	[D_STEP238]
+360:	proc  2 (scheduler) /home/satt/icebka/usfq/thesis/repo/here-beek/Kivi/temp/beek_c3_b5_20261207T175040693450Z_1519dc73_i001/3/main.pml:165 (state 1253)	[((sIndex!=sTail))]
+[**][Scheduler] Attempting to schedule Pod 15
+[***][SchedulerPlugins] Finished nodeNameFilter.
+[*****]Printing score for the current plugin...
+[*****]Node 1, score: 0, curScore: 0
+[*****]Node 2, score: 0, curScore: 0
+[*****]Node 3, score: 0, curScore: 0
+[***][SchedulerPlugins] Finished nodeAffinityFilter.
+[*****]Printing score for the current plugin...
+[*****]Node 1, score: 0, curScore: 0
+[*****]Node 2, score: 0, curScore: 0
+[*****]Node 3, score: 0, curScore: 0
+[***][SchedulerPlugins] Finished nodeResourcesFitFilter.
+[*****]Printing score for the current plugin...
+[*****]Node 1, score: 0, curScore: 0
+[*****]Node 2, score: 0, curScore: 0
+[*****]Node 3, score: 0, curScore: 0
+[******] Matching pod 1 (status 1, loc 1)
+[******] matching pod 1 with {0, 2}
+[******] matched pod 1 with {0, 2}
+[******] Matching pod 2 (status 1, loc 1)
+[******] matching pod 2 with {0, 2}
+[******] matched pod 2 with {0, 2}
+[******] Matching pod 3 (status 1, loc 1)
+[******] matching pod 3 with {0, 2}
+[******] matched pod 3 with {0, 2}
+[******] Matching pod 4 (status 1, loc 1)
+[******] matching pod 4 with {0, 2}
+[******] matched pod 4 with {0, 2}
+[******] Matching pod 5 (status 1, loc 1)
+[******] matching pod 5 with {0, 2}
+[******] matched pod 5 with {0, 2}
+[******] Matching pod 6 (status 1, loc 2)
+[******] Matching pod 7 (status 1, loc 2)
+[******] Matching pod 8 (status 1, loc 2)
+[******] Matching pod 9 (status 1, loc 2)
+[******] Matching pod 10 (status 1, loc 3)
+[******] Matching pod 11 (status 1, loc 3)
+[******] Matching pod 12 (status 1, loc 3)
+[******] Matching pod 13 (status 1, loc 3)
+[******] Matching pod 14 (status 1, loc 3)
+[******] Matching pod 15 (status 2, loc 0)
+[****][SchedulerPlugins] Matched pod for {node 1, topologyKey 1} is 5
+[****][SchedulerPlugins] Matched pod for {1, 1} is 5
+[******] Matching pod 1 (status 1, loc 1)
+[******] matching pod 1 with {0, 2}
+[******] matched pod 1 with {0, 2}
+[******] Matching pod 2 (status 1, loc 1)
+[******] matching pod 2 with {0, 2}
+[******] matched pod 2 with {0, 2}
+[******] Matching pod 3 (status 1, loc 1)
+[******] matching pod 3 with {0, 2}
+[******] matched pod 3 with {0, 2}
+[******] Matching pod 4 (status 1, loc 1)
+[******] matching pod 4 with {0, 2}
+[******] matched pod 4 with {0, 2}
+[******] Matching pod 5 (status 1, loc 1)
+[******] matching pod 5 with {0, 2}
+[******] matched pod 5 with {0, 2}
+[******] Matching pod 6 (status 1, loc 2)
+[******] Matching pod 7 (status 1, loc 2)
+[******] Matching pod 8 (status 1, loc 2)
+[******] Matching pod 9 (status 1, loc 2)
+[******] Matching pod 10 (status 1, loc 3)
+[******] Matching pod 11 (status 1, loc 3)
+[******] Matching pod 12 (status 1, loc 3)
+[******] Matching pod 13 (status 1, loc 3)
+[******] Matching pod 14 (status 1, loc 3)
+[******] Matching pod 15 (status 2, loc 0)
+[****][SchedulerPlugins] Matched pod for {node 1, topologyKey 0} is 5
+[****][SchedulerPlugins] Matched pod for {0, 1} is 5
+[******] Matching pod 1 (status 1, loc 1)
+[******] Matching pod 2 (status 1, loc 1)
+[******] Matching pod 3 (status 1, loc 1)
+[******] Matching pod 4 (status 1, loc 1)
+[******] Matching pod 5 (status 1, loc 1)
+[******] Matching pod 6 (status 1, loc 2)
+[******] matching pod 6 with {0, 2}
+[******] matched pod 6 with {0, 2}
+[******] Matching pod 7 (status 1, loc 2)
+[******] matching pod 7 with {0, 2}
+[******] matched pod 7 with {0, 2}
+[******] Matching pod 8 (status 1, loc 2)
+[******] matching pod 8 with {0, 2}
+[******] matched pod 8 with {0, 2}
+[******] Matching pod 9 (status 1, loc 2)
+[******] matching pod 9 with {0, 2}
+[******] matched pod 9 with {0, 2}
+[******] Matching pod 10 (status 1, loc 3)
+[******] Matching pod 11 (status 1, loc 3)
+[******] Matching pod 12 (status 1, loc 3)
+[******] Matching pod 13 (status 1, loc 3)
+[******] Matching pod 14 (status 1, loc 3)
+[******] Matching pod 15 (status 2, loc 0)
+[****][SchedulerPlugins] Matched pod for {node 2, topologyKey 1} is 4
+[****][SchedulerPlugins] Matched pod for {1, 2} is 4
+[******] Matching pod 1 (status 1, loc 1)
+[******] Matching pod 2 (status 1, loc 1)
+[******] Matching pod 3 (status 1, loc 1)
+[******] Matching pod 4 (status 1, loc 1)
+[******] Matching pod 5 (status 1, loc 1)
+[******] Matching pod 6 (status 1, loc 2)
+[******] matching pod 6 with {0, 2}
+[******] matched pod 6 with {0, 2}
+[******] Matching pod 7 (status 1, loc 2)
+[******] matching pod 7 with {0, 2}
+[******] matched pod 7 with {0, 2}
+[******] Matching pod 8 (status 1, loc 2)
+[******] matching pod 8 with {0, 2}
+[******] matched pod 8 with {0, 2}
+[******] Matching pod 9 (status 1, loc 2)
+[******] matching pod 9 with {0, 2}
+[******] matched pod 9 with {0, 2}
+[******] Matching pod 10 (status 1, loc 3)
+[******] Matching pod 11 (status 1, loc 3)
+[******] Matching pod 12 (status 1, loc 3)
+[******] Matching pod 13 (status 1, loc 3)
+[******] Matching pod 14 (status 1, loc 3)
+[******] Matching pod 15 (status 2, loc 0)
+[****][SchedulerPlugins] Matched pod for {node 2, topologyKey 0} is 4
+[****][SchedulerPlugins] Matched pod for {0, 1} is 4
+[******] Matching pod 1 (status 1, loc 1)
+[******] Matching pod 2 (status 1, loc 1)
+[******] Matching pod 3 (status 1, loc 1)
+[******] Matching pod 4 (status 1, loc 1)
+[******] Matching pod 5 (status 1, loc 1)
+[******] Matching pod 6 (status 1, loc 2)
+[******] Matching pod 7 (status 1, loc 2)
+[******] Matching pod 8 (status 1, loc 2)
+[******] Matching pod 9 (status 1, loc 2)
+[******] Matching pod 10 (status 1, loc 3)
+[******] matching pod 10 with {0, 2}
+[******] matched pod 10 with {0, 2}
+[******] Matching pod 11 (status 1, loc 3)
+[******] matching pod 11 with {0, 2}
+[******] matched pod 11 with {0, 2}
+[******] Matching pod 12 (status 1, loc 3)
+[******] matching pod 12 with {0, 2}
+[******] matched pod 12 with {0, 2}
+[******] Matching pod 13 (status 1, loc 3)
+[******] matching pod 13 with {0, 2}
+[******] matched pod 13 with {0, 2}
+[******] Matching pod 14 (status 1, loc 3)
+[******] matching pod 14 with {0, 2}
+[******] matched pod 14 with {0, 2}
+[******] Matching pod 15 (status 2, loc 0)
+[****][SchedulerPlugins] Matched pod for {node 3, topologyKey 1} is 5
+[****][SchedulerPlugins] Matched pod for {1, 3} is 5
+[******] Matching pod 1 (status 1, loc 1)
+[******] Matching pod 2 (status 1, loc 1)
+[******] Matching pod 3 (status 1, loc 1)
+[******] Matching pod 4 (status 1, loc 1)
+[******] Matching pod 5 (status 1, loc 1)
+[******] Matching pod 6 (status 1, loc 2)
+[******] Matching pod 7 (status 1, loc 2)
+[******] Matching pod 8 (status 1, loc 2)
+[******] Matching pod 9 (status 1, loc 2)
+[******] Matching pod 10 (status 1, loc 3)
+[******] matching pod 10 with {0, 2}
+[******] matched pod 10 with {0, 2}
+[******] Matching pod 11 (status 1, loc 3)
+[******] matching pod 11 with {0, 2}
+[******] matched pod 11 with {0, 2}
+[******] Matching pod 12 (status 1, loc 3)
+[******] matching pod 12 with {0, 2}
+[******] matched pod 12 with {0, 2}
+[******] Matching pod 13 (status 1, loc 3)
+[******] matching pod 13 with {0, 2}
+[******] matched pod 13 with {0, 2}
+[******] Matching pod 14 (status 1, loc 3)
+[******] matching pod 14 with {0, 2}
+[******] matched pod 14 with {0, 2}
+[******] Matching pod 15 (status 2, loc 0)
+[****][SchedulerPlugins] Matched pod for {node 3, topologyKey 0} is 5
+[****][SchedulerPlugins] Matched pod for {0, 2} is 5
+tpKeyToCriticalPaths 5, 0
+tpKeyToCriticalPaths 4, 1
+tpKeyToCriticalPaths 15, 2
+tpKeyToCriticalPaths 15, 3
+[****][SchedulerPlugins] PodTopoSpread: on node 1, total num 5, selfMatchNum 1, minMatchNum 4
+[****][SchedulerPlugins] PodTopoSpread: on node 1, total num 9, selfMatchNum 1, minMatchNum 5
+[***][SchedulerPlugins] Node 1 not passing topoSpreadConstraints 1
+[****][SchedulerPlugins] PodTopoSpread: on node 2, total num 4, selfMatchNum 1, minMatchNum 4
+[****][SchedulerPlugins] PodTopoSpread: on node 2, total num 9, selfMatchNum 1, minMatchNum 5
+[***][SchedulerPlugins] Node 2 not passing topoSpreadConstraints 1
+[****][SchedulerPlugins] PodTopoSpread: on node 3, total num 5, selfMatchNum 1, minMatchNum 4
+[****][SchedulerPlugins] PodTopoSpread: on node 3, total num 5, selfMatchNum 1, minMatchNum 5
+[***][SchedulerPlugins] Finished podTopologySpreadFiltering.
+[*****]Printing score for the current plugin...
+[*****]Node 1, score: -1, curScore: 0
+[*****]Node 2, score: -1, curScore: 0
+[*****]Node 3, score: 0, curScore: 0
+[***][SchedulerPlugins] Finished nodeAffinityScore.
+[*****]Printing score for the current plugin...
+[*****]Node 1, score: -1, curScore: 0
+[*****]Node 2, score: -1, curScore: 0
+[*****]Node 3, score: 200, curScore: 0
+[***][SchedulerPlugins] Finished nodeResourceFitScore.
+[*****]Printing score for the current plugin...
+[*****]Node 1, score: -1, curScore: 0
+[*****]Node 2, score: -1, curScore: 0
+[*****]Node 3, score: 266, curScore: 0
+[***][SchedulerPlugins] Finished podTopologySpreadScoring.
+[*****]Printing score for the current plugin...
+[*****]Node 1, score: -1, curScore: 0
+[*****]Node 2, score: -1, curScore: 0
+[*****]Node 3, score: 466, curScore: 0
+[*][Scheduler] scheduled; 15; 3; Pod 15 is scheduled on node 3
+[******] Printing queue: 15 0 
+[******] Printing queue: 1 1 1 0 
+361:	proc  2 (scheduler) /home/satt/icebka/usfq/thesis/repo/here-beek/Kivi/temp/beek_c3_b5_20261207T175040693450Z_1519dc73_i001/3/main.pml:171 (state 1249)	[D_STEP171]
+362:	proc  5 (kubelet) /home/satt/icebka/usfq/thesis/repo/here-beek/Kivi/temp/beek_c3_b5_20261207T175040693450Z_1519dc73_i001/3/main.pml:14 (state 439)	[((kblIndex!=kblTail))]
+[***] Adding added flag to deployment 1
+[******] Printing queue: 1 0 
+[*][Kubelet] start; 15; 3; Created pod 15 on node 3, deployment 1 now have 15 replicas
+363:	proc  5 (kubelet) /home/satt/icebka/usfq/thesis/repo/here-beek/Kivi/temp/beek_c3_b5_20261207T175040693450Z_1519dc73_i001/3/main.pml:20 (state 435)	[D_STEP20]
+364:	proc  6 (checkBalanceNode) /home/satt/icebka/usfq/thesis/repo/here-beek/Kivi/temp/beek_c3_b5_20261207T175040693450Z_1519dc73_i001/3/main.pml:90 (state 59)	[(d[did].added_for_check_balance)]
+365:	proc  3 (hpa) /home/satt/icebka/usfq/thesis/repo/here-beek/Kivi/temp/beek_c3_b5_20261207T175040693450Z_1519dc73_i001/3/main.pml:219 (state 298)	[(((hpaIndex!=hpaTail)&&(((time-local_last_time)>=150)||((((sIndex==sTail)&&(kblIndex==kblTail))&&(dcIndex==dcTail))&&(ncIndex==ncTail)))))]
+[**][HPA] HPA working on deployment 1
+[******][HPA] curD 1, j 0, d[curD].curVersion 0, k 1, pods[k].status 1 
+[*****][HPA] Calculating metrics for pod 1 (status 1), totalReplicas 15
+[******][HPA] curD 1, j 1, d[curD].curVersion 0, k 2, pods[k].status 1 
+[*****][HPA] Calculating metrics for pod 2 (status 1), totalReplicas 15
+[******][HPA] curD 1, j 2, d[curD].curVersion 0, k 3, pods[k].status 1 
+[*****][HPA] Calculating metrics for pod 3 (status 1), totalReplicas 15
+[******][HPA] curD 1, j 3, d[curD].curVersion 0, k 4, pods[k].status 1 
+[*****][HPA] Calculating metrics for pod 4 (status 1), totalReplicas 15
+[******][HPA] curD 1, j 4, d[curD].curVersion 0, k 5, pods[k].status 1 
+[*****][HPA] Calculating metrics for pod 5 (status 1), totalReplicas 15
+[******][HPA] curD 1, j 5, d[curD].curVersion 0, k 6, pods[k].status 1 
+[*****][HPA] Calculating metrics for pod 6 (status 1), totalReplicas 15
+[******][HPA] curD 1, j 6, d[curD].curVersion 0, k 7, pods[k].status 1 
+[*****][HPA] Calculating metrics for pod 7 (status 1), totalReplicas 15
+[******][HPA] curD 1, j 7, d[curD].curVersion 0, k 8, pods[k].status 1 
+[*****][HPA] Calculating metrics for pod 8 (status 1), totalReplicas 15
+[******][HPA] curD 1, j 8, d[curD].curVersion 0, k 9, pods[k].status 1 
+[*****][HPA] Calculating metrics for pod 9 (status 1), totalReplicas 15
+[******][HPA] curD 1, j 9, d[curD].curVersion 0, k 10, pods[k].status 1 
+[*****][HPA] Calculating metrics for pod 10 (status 1), totalReplicas 15
+[******][HPA] curD 1, j 10, d[curD].curVersion 0, k 11, pods[k].status 1 
+[*****][HPA] Calculating metrics for pod 11 (status 1), totalReplicas 15
+[******][HPA] curD 1, j 11, d[curD].curVersion 0, k 12, pods[k].status 1 
+[*****][HPA] Calculating metrics for pod 12 (status 1), totalReplicas 15
+[******][HPA] curD 1, j 12, d[curD].curVersion 0, k 13, pods[k].status 1 
+[*****][HPA] Calculating metrics for pod 13 (status 1), totalReplicas 15
+[******][HPA] curD 1, j 13, d[curD].curVersion 0, k 14, pods[k].status 1 
+[*****][HPA] Calculating metrics for pod 14 (status 1), totalReplicas 15
+[******][HPA] curD 1, j 14, d[curD].curVersion 0, k 15, pods[k].status 1 
+[*****][HPA] Calculating metrics for pod 15 (status 1), totalReplicas 15
+[****][HPA] Computing metric, metricsTotal is 123, requestTotal is 120
+[****][HPA] Computing metric, currentUsage is 102
+[**][HPA] Exceed the HPA tolerence
+[****][HPA] Current curMetricType 1, currentUsage 102, metricsTotal 123, totalReplicas 15, curMetricTarget 91
+[**][HPA] Got new desiredReplicas 17, was 15
+[***][HPA] After normalizing, got new desiredReplicas 15, was 15
+[**][HPA] HPA finished on deployment 1
+[****]time 453, local_last_time 453
+366:	proc  3 (hpa) /home/satt/icebka/usfq/thesis/repo/here-beek/Kivi/temp/beek_c3_b5_20261207T175040693450Z_1519dc73_i001/3/main.pml:225 (state 297)	[D_STEP225]
+367:	proc  6 (checkBalanceNode) /home/satt/icebka/usfq/thesis/repo/here-beek/Kivi/temp/beek_c3_b5_20261207T175040693450Z_1519dc73_i001/3/main.pml:92 (state 58)	[podNode[0] = 0]
+368:	proc  6 (checkBalanceNode) /home/satt/icebka/usfq/thesis/repo/here-beek/Kivi/temp/beek_c3_b5_20261207T175040693450Z_1519dc73_i001/3/main.pml:94 (state 12)	[((i<=3))]
+369:	proc  6 (checkBalanceNode) /home/satt/icebka/usfq/thesis/repo/here-beek/Kivi/temp/beek_c3_b5_20261207T175040693450Z_1519dc73_i001/3/main.pml:94 (state 12)	[((i<=3))]
+370:	proc  6 (checkBalanceNode) /home/satt/icebka/usfq/thesis/repo/here-beek/Kivi/temp/beek_c3_b5_20261207T175040693450Z_1519dc73_i001/3/main.pml:94 (state 12)	[((i<=3))]
+371:	proc  6 (checkBalanceNode) /home/satt/icebka/usfq/thesis/repo/here-beek/Kivi/temp/beek_c3_b5_20261207T175040693450Z_1519dc73_i001/3/main.pml:94 (state 12)	[else]
+372:	proc  6 (checkBalanceNode) /home/satt/icebka/usfq/thesis/repo/here-beek/Kivi/temp/beek_c3_b5_20261207T175040693450Z_1519dc73_i001/3/main.pml:97 (state 15)	[i = 1]
+373:	proc  6 (checkBalanceNode) /home/satt/icebka/usfq/thesis/repo/here-beek/Kivi/temp/beek_c3_b5_20261207T175040693450Z_1519dc73_i001/3/main.pml:97 (state 25)	[((i<=15))]
+374:	proc  6 (checkBalanceNode) /home/satt/icebka/usfq/thesis/repo/here-beek/Kivi/temp/beek_c3_b5_20261207T175040693450Z_1519dc73_i001/3/main.pml:99 (state 20)	[((pods[i].status==1))]
+375:	proc  6 (checkBalanceNode) /home/satt/icebka/usfq/thesis/repo/here-beek/Kivi/temp/beek_c3_b5_20261207T175040693450Z_1519dc73_i001/3/main.pml:97 (state 25)	[((i<=15))]
+376:	proc  6 (checkBalanceNode) /home/satt/icebka/usfq/thesis/repo/here-beek/Kivi/temp/beek_c3_b5_20261207T175040693450Z_1519dc73_i001/3/main.pml:99 (state 20)	[((pods[i].status==1))]
+377:	proc  6 (checkBalanceNode) /home/satt/icebka/usfq/thesis/repo/here-beek/Kivi/temp/beek_c3_b5_20261207T175040693450Z_1519dc73_i001/3/main.pml:97 (state 25)	[((i<=15))]
+378:	proc  6 (checkBalanceNode) /home/satt/icebka/usfq/thesis/repo/here-beek/Kivi/temp/beek_c3_b5_20261207T175040693450Z_1519dc73_i001/3/main.pml:99 (state 20)	[((pods[i].status==1))]
+379:	proc  6 (checkBalanceNode) /home/satt/icebka/usfq/thesis/repo/here-beek/Kivi/temp/beek_c3_b5_20261207T175040693450Z_1519dc73_i001/3/main.pml:97 (state 25)	[((i<=15))]
+380:	proc  6 (checkBalanceNode) /home/satt/icebka/usfq/thesis/repo/here-beek/Kivi/temp/beek_c3_b5_20261207T175040693450Z_1519dc73_i001/3/main.pml:99 (state 20)	[((pods[i].status==1))]
+381:	proc  6 (checkBalanceNode) /home/satt/icebka/usfq/thesis/repo/here-beek/Kivi/temp/beek_c3_b5_20261207T175040693450Z_1519dc73_i001/3/main.pml:97 (state 25)	[((i<=15))]
+382:	proc  6 (checkBalanceNode) /home/satt/icebka/usfq/thesis/repo/here-beek/Kivi/temp/beek_c3_b5_20261207T175040693450Z_1519dc73_i001/3/main.pml:99 (state 20)	[((pods[i].status==1))]
+383:	proc  6 (checkBalanceNode) /home/satt/icebka/usfq/thesis/repo/here-beek/Kivi/temp/beek_c3_b5_20261207T175040693450Z_1519dc73_i001/3/main.pml:97 (state 25)	[((i<=15))]
+384:	proc  6 (checkBalanceNode) /home/satt/icebka/usfq/thesis/repo/here-beek/Kivi/temp/beek_c3_b5_20261207T175040693450Z_1519dc73_i001/3/main.pml:99 (state 20)	[((pods[i].status==1))]
+385:	proc  6 (checkBalanceNode) /home/satt/icebka/usfq/thesis/repo/here-beek/Kivi/temp/beek_c3_b5_20261207T175040693450Z_1519dc73_i001/3/main.pml:97 (state 25)	[((i<=15))]
+386:	proc  6 (checkBalanceNode) /home/satt/icebka/usfq/thesis/repo/here-beek/Kivi/temp/beek_c3_b5_20261207T175040693450Z_1519dc73_i001/3/main.pml:99 (state 20)	[((pods[i].status==1))]
+387:	proc  6 (checkBalanceNode) /home/satt/icebka/usfq/thesis/repo/here-beek/Kivi/temp/beek_c3_b5_20261207T175040693450Z_1519dc73_i001/3/main.pml:97 (state 25)	[((i<=15))]
+388:	proc  6 (checkBalanceNode) /home/satt/icebka/usfq/thesis/repo/here-beek/Kivi/temp/beek_c3_b5_20261207T175040693450Z_1519dc73_i001/3/main.pml:99 (state 20)	[((pods[i].status==1))]
+389:	proc  6 (checkBalanceNode) /home/satt/icebka/usfq/thesis/repo/here-beek/Kivi/temp/beek_c3_b5_20261207T175040693450Z_1519dc73_i001/3/main.pml:97 (state 25)	[((i<=15))]
+390:	proc  6 (checkBalanceNode) /home/satt/icebka/usfq/thesis/repo/here-beek/Kivi/temp/beek_c3_b5_20261207T175040693450Z_1519dc73_i001/3/main.pml:99 (state 20)	[((pods[i].status==1))]
+391:	proc  6 (checkBalanceNode) /home/satt/icebka/usfq/thesis/repo/here-beek/Kivi/temp/beek_c3_b5_20261207T175040693450Z_1519dc73_i001/3/main.pml:97 (state 25)	[((i<=15))]
+392:	proc  6 (checkBalanceNode) /home/satt/icebka/usfq/thesis/repo/here-beek/Kivi/temp/beek_c3_b5_20261207T175040693450Z_1519dc73_i001/3/main.pml:99 (state 20)	[((pods[i].status==1))]
+393:	proc  6 (checkBalanceNode) /home/satt/icebka/usfq/thesis/repo/here-beek/Kivi/temp/beek_c3_b5_20261207T175040693450Z_1519dc73_i001/3/main.pml:97 (state 25)	[((i<=15))]
+394:	proc  6 (checkBalanceNode) /home/satt/icebka/usfq/thesis/repo/here-beek/Kivi/temp/beek_c3_b5_20261207T175040693450Z_1519dc73_i001/3/main.pml:99 (state 20)	[((pods[i].status==1))]
+395:	proc  6 (checkBalanceNode) /home/satt/icebka/usfq/thesis/repo/here-beek/Kivi/temp/beek_c3_b5_20261207T175040693450Z_1519dc73_i001/3/main.pml:97 (state 25)	[((i<=15))]
+396:	proc  6 (checkBalanceNode) /home/satt/icebka/usfq/thesis/repo/here-beek/Kivi/temp/beek_c3_b5_20261207T175040693450Z_1519dc73_i001/3/main.pml:99 (state 20)	[((pods[i].status==1))]
+397:	proc  6 (checkBalanceNode) /home/satt/icebka/usfq/thesis/repo/here-beek/Kivi/temp/beek_c3_b5_20261207T175040693450Z_1519dc73_i001/3/main.pml:97 (state 25)	[((i<=15))]
+398:	proc  6 (checkBalanceNode) /home/satt/icebka/usfq/thesis/repo/here-beek/Kivi/temp/beek_c3_b5_20261207T175040693450Z_1519dc73_i001/3/main.pml:99 (state 20)	[((pods[i].status==1))]
+399:	proc  6 (checkBalanceNode) /home/satt/icebka/usfq/thesis/repo/here-beek/Kivi/temp/beek_c3_b5_20261207T175040693450Z_1519dc73_i001/3/main.pml:97 (state 25)	[((i<=15))]
+400:	proc  6 (checkBalanceNode) /home/satt/icebka/usfq/thesis/repo/here-beek/Kivi/temp/beek_c3_b5_20261207T175040693450Z_1519dc73_i001/3/main.pml:99 (state 20)	[((pods[i].status==1))]
+401:	proc  6 (checkBalanceNode) /home/satt/icebka/usfq/thesis/repo/here-beek/Kivi/temp/beek_c3_b5_20261207T175040693450Z_1519dc73_i001/3/main.pml:97 (state 25)	[((i<=15))]
+402:	proc  6 (checkBalanceNode) /home/satt/icebka/usfq/thesis/repo/here-beek/Kivi/temp/beek_c3_b5_20261207T175040693450Z_1519dc73_i001/3/main.pml:99 (state 20)	[((pods[i].status==1))]
+403:	proc  6 (checkBalanceNode) /home/satt/icebka/usfq/thesis/repo/here-beek/Kivi/temp/beek_c3_b5_20261207T175040693450Z_1519dc73_i001/3/main.pml:97 (state 25)	[else]
+404:	proc  6 (checkBalanceNode) /home/satt/icebka/usfq/thesis/repo/here-beek/Kivi/temp/beek_c3_b5_20261207T175040693450Z_1519dc73_i001/3/main.pml:104 (state 28)	[minNum = 15]
+405:	proc  6 (checkBalanceNode) /home/satt/icebka/usfq/thesis/repo/here-beek/Kivi/temp/beek_c3_b5_20261207T175040693450Z_1519dc73_i001/3/main.pml:105 (state 39)	[((i<=3))]
+406:	proc  6 (checkBalanceNode) /home/satt/icebka/usfq/thesis/repo/here-beek/Kivi/temp/beek_c3_b5_20261207T175040693450Z_1519dc73_i001/3/main.pml:107 (state 34)	[(((minNum>podNode[i])&&(nodes[i].status==1)))]
+407:	proc  6 (checkBalanceNode) /home/satt/icebka/usfq/thesis/repo/here-beek/Kivi/temp/beek_c3_b5_20261207T175040693450Z_1519dc73_i001/3/main.pml:105 (state 39)	[((i<=3))]
+408:	proc  6 (checkBalanceNode) /home/satt/icebka/usfq/thesis/repo/here-beek/Kivi/temp/beek_c3_b5_20261207T175040693450Z_1519dc73_i001/3/main.pml:107 (state 34)	[(((minNum>podNode[i])&&(nodes[i].status==1)))]
+409:	proc  6 (checkBalanceNode) /home/satt/icebka/usfq/thesis/repo/here-beek/Kivi/temp/beek_c3_b5_20261207T175040693450Z_1519dc73_i001/3/main.pml:105 (state 39)	[((i<=3))]
+410:	proc  6 (checkBalanceNode) /home/satt/icebka/usfq/thesis/repo/here-beek/Kivi/temp/beek_c3_b5_20261207T175040693450Z_1519dc73_i001/3/main.pml:107 (state 34)	[else]
+411:	proc  6 (checkBalanceNode) /home/satt/icebka/usfq/thesis/repo/here-beek/Kivi/temp/beek_c3_b5_20261207T175040693450Z_1519dc73_i001/3/main.pml:105 (state 36)	[i = (i+1)]
+412:	proc  6 (checkBalanceNode) /home/satt/icebka/usfq/thesis/repo/here-beek/Kivi/temp/beek_c3_b5_20261207T175040693450Z_1519dc73_i001/3/main.pml:105 (state 39)	[else]
+413:	proc  6 (checkBalanceNode) /home/satt/icebka/usfq/thesis/repo/here-beek/Kivi/temp/beek_c3_b5_20261207T175040693450Z_1519dc73_i001/3/main.pml:112 (state 42)	[i = 1]
+414:	proc  6 (checkBalanceNode) /home/satt/icebka/usfq/thesis/repo/here-beek/Kivi/temp/beek_c3_b5_20261207T175040693450Z_1519dc73_i001/3/main.pml:112 (state 53)	[((i<=3))]
+415:	proc  6 (checkBalanceNode) /home/satt/icebka/usfq/thesis/repo/here-beek/Kivi/temp/beek_c3_b5_20261207T175040693450Z_1519dc73_i001/3/main.pml:114 (state 48)	[else]
+416:	proc  6 (checkBalanceNode) /home/satt/icebka/usfq/thesis/repo/here-beek/Kivi/temp/beek_c3_b5_20261207T175040693450Z_1519dc73_i001/3/main.pml:112 (state 50)	[i = (i+1)]
+417:	proc  6 (checkBalanceNode) /home/satt/icebka/usfq/thesis/repo/here-beek/Kivi/temp/beek_c3_b5_20261207T175040693450Z_1519dc73_i001/3/main.pml:112 (state 53)	[((i<=3))]
+418:	proc  6 (checkBalanceNode) /home/satt/icebka/usfq/thesis/repo/here-beek/Kivi/temp/beek_c3_b5_20261207T175040693450Z_1519dc73_i001/3/main.pml:114 (state 48)	[else]
+419:	proc  6 (checkBalanceNode) /home/satt/icebka/usfq/thesis/repo/here-beek/Kivi/temp/beek_c3_b5_20261207T175040693450Z_1519dc73_i001/3/main.pml:112 (state 50)	[i = (i+1)]
+420:	proc  6 (checkBalanceNode) /home/satt/icebka/usfq/thesis/repo/here-beek/Kivi/temp/beek_c3_b5_20261207T175040693450Z_1519dc73_i001/3/main.pml:112 (state 53)	[((i<=3))]
+[*][checkBalanceNode] The pods are unbalanced on Node! With a skew 2
+pan:1: assertion violated 0 (at depth 421)
+spin: trail ends after 421 steps
+#processes 7:
+421:	proc 0 (:init:)  /home/satt/icebka/usfq/thesis/repo/here-beek/Kivi/temp/beek_c3_b5_20261207T175040693450Z_1519dc73_i001/3/main.pml:380 (state 495)
+		-end-
+421:	proc 1 (deploymentController)  /home/satt/icebka/usfq/thesis/repo/here-beek/Kivi/temp/beek_c3_b5_20261207T175040693450Z_1519dc73_i001/3/main.pml:227 (state 2022)
+		(((dcIndex!=dcTail)&&(kblIndex==kblTail)))
+421:	proc 2 (scheduler)  /home/satt/icebka/usfq/thesis/repo/here-beek/Kivi/temp/beek_c3_b5_20261207T175040693450Z_1519dc73_i001/3/main.pml:165 (state 1250)
+		((sIndex!=sTail))
+421:	proc 3 (hpa)  /home/satt/icebka/usfq/thesis/repo/here-beek/Kivi/temp/beek_c3_b5_20261207T175040693450Z_1519dc73_i001/3/main.pml:219 (state 298)
+		(((hpaIndex!=hpaTail)&&(((time-local_last_time)>=150)||((((sIndex==sTail)&&(kblIndex==kblTail))&&(dcIndex==dcTail))&&(ncIndex==ncTail)))))
+421:	proc 4 (nodeController)  /home/satt/icebka/usfq/thesis/repo/here-beek/Kivi/temp/beek_c3_b5_20261207T175040693450Z_1519dc73_i001/3/main.pml:19 (state 114)
+		((ncIndex!=ncTail))
+421:	proc 5 (kubelet)  /home/satt/icebka/usfq/thesis/repo/here-beek/Kivi/temp/beek_c3_b5_20261207T175040693450Z_1519dc73_i001/3/main.pml:14 (state 436)
+		((kblIndex!=kblTail))
+421:	proc 6 (checkBalanceNode)  /home/satt/icebka/usfq/thesis/repo/here-beek/Kivi/temp/beek_c3_b5_20261207T175040693450Z_1519dc73_i001/3/main.pml:114 (state 48) (invalid end state)
+		((((podNode[i]-minNum)>1)&&(nodes[i].status==1)))
+		else
+global vars:
+	byte   sQueue[0]:	15
+	byte   sQueue[1]:	0
+	byte   sQueue[2]:	0
+	byte   sQueue[3]:	0
+	byte   sQueue[4]:	0
+	byte   sQueue[5]:	0
+	byte   sQueue[6]:	0
+	byte   sQueue[7]:	0
+	byte   sQueue[8]:	0
+	byte   sQueue[9]:	0
+	byte   sQueue[10]:	0
+	byte   sQueue[11]:	0
+	byte   sQueue[12]:	0
+	byte   sQueue[13]:	0
+	byte   sQueue[14]:	0
+	byte   sQueue[15]:	0
+	byte   sQueue[16]:	0
+	short  sTail:	1
+	short  sIndex:	1
+	byte   dsQueue[0]:	1
+	byte   dsQueue[1]:	0
+	byte   dsQueue[2]:	0
+	byte   dsQueue[3]:	0
+	byte   dsQueue[4]:	0
+	byte   dsQueue[5]:	0
+	byte   dsQueue[6]:	0
+	byte   dsQueue[7]:	0
+	byte   dsQueue[8]:	0
+	byte   dsQueue[9]:	0
+	byte   dsQueue[10]:	0
+	byte   dsQueue[11]:	0
+	byte   dsQueue[12]:	0
+	byte   dsQueue[13]:	0
+	byte   dsQueue[14]:	0
+	byte   dsQueue[15]:	0
+	byte   dsQueue[16]:	0
+	short  dsTail:	1
+	short  dsIndex:	0
+	byte   dcQueue[0]:	1
+	byte   dcQueue[1]:	0
+	byte   dcQueue[2]:	0
+	byte   dcQueue[3]:	0
+	byte   dcQueue[4]:	0
+	byte   dcQueue[5]:	0
+	byte   dcQueue[6]:	0
+	byte   dcQueue[7]:	0
+	byte   dcQueue[8]:	0
+	byte   dcQueue[9]:	0
+	short  dcTail:	1
+	short  dcIndex:	1
+	byte   hpaQueue[0]:	1
+	byte   hpaQueue[1]:	1
+	byte   hpaQueue[2]:	1
+	byte   hpaQueue[3]:	0
+	byte   hpaQueue[4]:	0
+	byte   hpaQueue[5]:	0
+	byte   hpaQueue[6]:	0
+	byte   hpaQueue[7]:	0
+	byte   hpaQueue[8]:	0
+	byte   hpaQueue[9]:	0
+	short  hpaTail:	3
+	short  hpaIndex:	3
+	byte   ncQueue[0]:	0
+	byte   ncQueue[1]:	0
+	byte   ncQueue[2]:	0
+	byte   ncQueue[3]:	0
+	byte   ncQueue[4]:	0
+	byte   ncQueue[5]:	0
+	byte   ncQueue[6]:	0
+	byte   ncQueue[7]:	0
+	byte   ncQueue[8]:	0
+	byte   ncQueue[9]:	0
+	short  ncTail:	0
+	short  ncIndex:	0
+	byte   kblQueue[0]:	15
+	byte   kblQueue[1]:	0
+	byte   kblQueue[2]:	0
+	byte   kblQueue[3]:	0
+	byte   kblQueue[4]:	0
+	byte   kblQueue[5]:	0
+	byte   kblQueue[6]:	0
+	byte   kblQueue[7]:	0
+	byte   kblQueue[8]:	0
+	byte   kblQueue[9]:	0
+	byte   kblQueue[10]:	0
+	byte   kblQueue[11]:	0
+	byte   kblQueue[12]:	0
+	byte   kblQueue[13]:	0
+	byte   kblQueue[14]:	0
+	byte   kblQueue[15]:	0
+	byte   kblQueue[16]:	0
+	short  kblTail:	1
+	short  kblIndex:	1
+	(struct d)
+	short  name:	0
+	byte   namespace:	0
+	bit    status:	0
+	short  deploymentId:	0
+	short  replicas:	0
+	short  specReplicas:	0
+	byte   version:	0
+	byte   podIds[0]:	0
+	byte   podIds[1]:	0
+	byte   podIds[2]:	0
+	byte   podIds[3]:	0
+	byte   podIds[4]:	0
+	byte   podIds[5]:	0
+	byte   podIds[6]:	0
+	byte   podIds[7]:	0
+	byte   podIds[8]:	0
+	byte   podIds[9]:	0
+	byte   podIds[10]:	0
+	byte   podIds[11]:	0
+	byte   podIds[12]:	0
+	byte   podIds[13]:	0
+	byte   podIds[14]:	0
+	short  deploymentId:	0
+	short  replicas:	0
+	short  specReplicas:	0
+	byte   version:	0
+	byte   podIds[0]:	0
+	byte   podIds[1]:	0
+	byte   podIds[2]:	0
+	byte   podIds[3]:	0
+	byte   podIds[4]:	0
+	byte   podIds[5]:	0
+	byte   podIds[6]:	0
+	byte   podIds[7]:	0
+	byte   podIds[8]:	0
+	byte   podIds[9]:	0
+	byte   podIds[10]:	0
+	byte   podIds[11]:	0
+	byte   podIds[12]:	0
+	byte   podIds[13]:	0
+	byte   podIds[14]:	0
+	bit    curVersion:	0
+	short  specReplicas:	0
+	short  replicas:	0
+	byte   maxSurge:	0
+	byte   maxUnavailable:	0
+	bit    strategy:	0
+	byte   podTemplateId:	0
+	bit    isEnabled:	0
+	byte   numMetrics:	0
+	byte   metricNames[0]:	0
+	short  metricTargets[0]:	0
+	byte   metricTypes[0]:	0
+	byte   minReplicas:	0
+	short  maxReplicas:	0
+	byte   replicasInDeletion:	0
+	byte   replicasInCreation:	0
+	bit    added_for_check_balance:	0
+	short  name:	19
+	byte   namespace:	0
+	bit    status:	1
+	short  deploymentId:	1
+	short  replicas:	15
+	short  specReplicas:	15
+	byte   version:	0
+	byte   podIds[0]:	1
+	byte   podIds[1]:	2
+	byte   podIds[2]:	3
+	byte   podIds[3]:	4
+	byte   podIds[4]:	5
+	byte   podIds[5]:	6
+	byte   podIds[6]:	7
+	byte   podIds[7]:	8
+	byte   podIds[8]:	9
+	byte   podIds[9]:	10
+	byte   podIds[10]:	11
+	byte   podIds[11]:	12
+	byte   podIds[12]:	13
+	byte   podIds[13]:	14
+	byte   podIds[14]:	15
+	short  deploymentId:	1
+	short  replicas:	0
+	short  specReplicas:	0
+	byte   version:	0
+	byte   podIds[0]:	0
+	byte   podIds[1]:	0
+	byte   podIds[2]:	0
+	byte   podIds[3]:	0
+	byte   podIds[4]:	0
+	byte   podIds[5]:	0
+	byte   podIds[6]:	0
+	byte   podIds[7]:	0
+	byte   podIds[8]:	0
+	byte   podIds[9]:	0
+	byte   podIds[10]:	0
+	byte   podIds[11]:	0
+	byte   podIds[12]:	0
+	byte   podIds[13]:	0
+	byte   podIds[14]:	0
+	bit    curVersion:	0
+	short  specReplicas:	15
+	short  replicas:	15
+	byte   maxSurge:	25
+	byte   maxUnavailable:	25
+	bit    strategy:	0
+	byte   podTemplateId:	1
+	bit    isEnabled:	1
+	byte   numMetrics:	1
+	byte   metricNames[0]:	0
+	short  metricTargets[0]:	91
+	byte   metricTypes[0]:	1
+	byte   minReplicas:	14
+	short  maxReplicas:	15
+	byte   replicasInDeletion:	0
+	byte   replicasInCreation:	0
+	bit    added_for_check_balance:	1
+	(struct pods)
+	byte   loc:	0
+	unsigned  status:	0
+	byte   curCpuIndex:	0
+	short  startTime:	0
+	unsigned  workloadType:	0
+	unsigned  workloadId:	0
+	unsigned  podTemplateId:	0
+	byte   loc:	1
+	unsigned  status:	1
+	byte   curCpuIndex:	1
+	short  startTime:	0
+	unsigned  workloadType:	1
+	unsigned  workloadId:	1
+	unsigned  podTemplateId:	1
+	byte   loc:	1
+	unsigned  status:	1
+	byte   curCpuIndex:	1
+	short  startTime:	0
+	unsigned  workloadType:	1
+	unsigned  workloadId:	1
+	unsigned  podTemplateId:	1
+	byte   loc:	1
+	unsigned  status:	1
+	byte   curCpuIndex:	1
+	short  startTime:	0
+	unsigned  workloadType:	1
+	unsigned  workloadId:	1
+	unsigned  podTemplateId:	1
+	byte   loc:	1
+	unsigned  status:	1
+	byte   curCpuIndex:	1
+	short  startTime:	0
+	unsigned  workloadType:	1
+	unsigned  workloadId:	1
+	unsigned  podTemplateId:	1
+	byte   loc:	1
+	unsigned  status:	1
+	byte   curCpuIndex:	1
+	short  startTime:	0
+	unsigned  workloadType:	1
+	unsigned  workloadId:	1
+	unsigned  podTemplateId:	1
+	byte   loc:	2
+	unsigned  status:	1
+	byte   curCpuIndex:	1
+	short  startTime:	0
+	unsigned  workloadType:	1
+	unsigned  workloadId:	1
+	unsigned  podTemplateId:	1
+	byte   loc:	2
+	unsigned  status:	1
+	byte   curCpuIndex:	1
+	short  startTime:	0
+	unsigned  workloadType:	1
+	unsigned  workloadId:	1
+	unsigned  podTemplateId:	1
+	byte   loc:	2
+	unsigned  status:	1
+	byte   curCpuIndex:	1
+	short  startTime:	0
+	unsigned  workloadType:	1
+	unsigned  workloadId:	1
+	unsigned  podTemplateId:	1
+	byte   loc:	2
+	unsigned  status:	1
+	byte   curCpuIndex:	1
+	short  startTime:	0
+	unsigned  workloadType:	1
+	unsigned  workloadId:	1
+	unsigned  podTemplateId:	1
+	byte   loc:	3
+	unsigned  status:	1
+	byte   curCpuIndex:	1
+	short  startTime:	0
+	unsigned  workloadType:	1
+	unsigned  workloadId:	1
+	unsigned  podTemplateId:	1
+	byte   loc:	3
+	unsigned  status:	1
+	byte   curCpuIndex:	1
+	short  startTime:	0
+	unsigned  workloadType:	1
+	unsigned  workloadId:	1
+	unsigned  podTemplateId:	1
+	byte   loc:	3
+	unsigned  status:	1
+	byte   curCpuIndex:	1
+	short  startTime:	0
+	unsigned  workloadType:	1
+	unsigned  workloadId:	1
+	unsigned  podTemplateId:	1
+	byte   loc:	3
+	unsigned  status:	1
+	byte   curCpuIndex:	1
+	short  startTime:	0
+	unsigned  workloadType:	1
+	unsigned  workloadId:	1
+	unsigned  podTemplateId:	1
+	byte   loc:	3
+	unsigned  status:	1
+	byte   curCpuIndex:	1
+	short  startTime:	0
+	unsigned  workloadType:	1
+	unsigned  workloadId:	1
+	unsigned  podTemplateId:	1
+	byte   loc:	3
+	unsigned  status:	1
+	byte   curCpuIndex:	1
+	short  startTime:	304
+	unsigned  workloadType:	1
+	unsigned  workloadId:	1
+	unsigned  podTemplateId:	1
+	(struct nodes)
+	short  cpu:	0
+	short  cpuLeft:	0
+	short  memory:	0
+	short  memLeft:	0
+	unsigned  status:	0
+	byte   numPod:	0
+	bit    maintained:	0
+	short  cpu:	64
+	short  cpuLeft:	21
+	short  memory:	64
+	short  memLeft:	24
+	unsigned  status:	1
+	byte   numPod:	5
+	bit    maintained:	0
+	short  cpu:	64
+	short  cpuLeft:	32
+	short  memory:	64
+	short  memLeft:	32
+	unsigned  status:	1
+	byte   numPod:	4
+	bit    maintained:	0
+	short  cpu:	64
+	short  cpuLeft:	16
+	short  memory:	64
+	short  memLeft:	16
+	unsigned  status:	1
+	byte   numPod:	6
+	bit    maintained:	0
+	(struct podsStable)
+	short  name:	0
+	byte   namespace:	0
+	short  score:	0
+	bit    important:	0
+	bit    critical:	0
+	short  cpu:	0
+	short  memory:	0
+	byte   labelKeyValue[0]:	0
+	byte   labelKeyValue[1]:	0
+	byte   labelKeyValue[2]:	0
+	byte   labelKeyValue[3]:	0
+	short  name:	0
+	byte   namespace:	0
+	short  score:	0
+	bit    important:	0
+	bit    critical:	0
+	short  cpu:	8
+	short  memory:	8
+	byte   labelKeyValue[0]:	0
+	byte   labelKeyValue[1]:	0
+	byte   labelKeyValue[2]:	1
+	byte   labelKeyValue[3]:	0
+	short  name:	0
+	byte   namespace:	0
+	short  score:	0
+	bit    important:	0
+	bit    critical:	0
+	short  cpu:	11
+	short  memory:	8
+	byte   labelKeyValue[0]:	0
+	byte   labelKeyValue[1]:	0
+	byte   labelKeyValue[2]:	1
+	byte   labelKeyValue[3]:	0
+	short  name:	0
+	byte   namespace:	0
+	short  score:	0
+	bit    important:	0
+	bit    critical:	0
+	short  cpu:	8
+	short  memory:	8
+	byte   labelKeyValue[0]:	0
+	byte   labelKeyValue[1]:	0
+	byte   labelKeyValue[2]:	1
+	byte   labelKeyValue[3]:	0
+	short  name:	0
+	byte   namespace:	0
+	short  score:	0
+	bit    important:	0
+	bit    critical:	0
+	short  cpu:	8
+	short  memory:	8
+	byte   labelKeyValue[0]:	0
+	byte   labelKeyValue[1]:	0
+	byte   labelKeyValue[2]:	1
+	byte   labelKeyValue[3]:	0
+	short  name:	0
+	byte   namespace:	0
+	short  score:	0
+	bit    important:	0
+	bit    critical:	0
+	short  cpu:	8
+	short  memory:	8
+	byte   labelKeyValue[0]:	0
+	byte   labelKeyValue[1]:	0
+	byte   labelKeyValue[2]:	1
+	byte   labelKeyValue[3]:	0
+	short  name:	0
+	byte   namespace:	0
+	short  score:	0
+	bit    important:	0
+	bit    critical:	0
+	short  cpu:	8
+	short  memory:	8
+	byte   labelKeyValue[0]:	0
+	byte   labelKeyValue[1]:	0
+	byte   labelKeyValue[2]:	1
+	byte   labelKeyValue[3]:	0
+	short  name:	0
+	byte   namespace:	0
+	short  score:	0
+	bit    important:	0
+	bit    critical:	0
+	short  cpu:	8
+	short  memory:	8
+	byte   labelKeyValue[0]:	0
+	byte   labelKeyValue[1]:	0
+	byte   labelKeyValue[2]:	1
+	byte   labelKeyValue[3]:	0
+	short  name:	0
+	byte   namespace:	0
+	short  score:	0
+	bit    important:	0
+	bit    critical:	0
+	short  cpu:	8
+	short  memory:	8
+	byte   labelKeyValue[0]:	0
+	byte   labelKeyValue[1]:	0
+	byte   labelKeyValue[2]:	1
+	byte   labelKeyValue[3]:	0
+	short  name:	0
+	byte   namespace:	0
+	short  score:	0
+	bit    important:	0
+	bit    critical:	0
+	short  cpu:	8
+	short  memory:	8
+	byte   labelKeyValue[0]:	0
+	byte   labelKeyValue[1]:	0
+	byte   labelKeyValue[2]:	1
+	byte   labelKeyValue[3]:	0
+	short  name:	0
+	byte   namespace:	0
+	short  score:	0
+	bit    important:	0
+	bit    critical:	0
+	short  cpu:	8
+	short  memory:	8
+	byte   labelKeyValue[0]:	0
+	byte   labelKeyValue[1]:	0
+	byte   labelKeyValue[2]:	1
+	byte   labelKeyValue[3]:	0
+	short  name:	0
+	byte   namespace:	0
+	short  score:	0
+	bit    important:	0
+	bit    critical:	0
+	short  cpu:	8
+	short  memory:	8
+	byte   labelKeyValue[0]:	0
+	byte   labelKeyValue[1]:	0
+	byte   labelKeyValue[2]:	1
+	byte   labelKeyValue[3]:	0
+	short  name:	0
+	byte   namespace:	0
+	short  score:	0
+	bit    important:	0
+	bit    critical:	0
+	short  cpu:	8
+	short  memory:	8
+	byte   labelKeyValue[0]:	0
+	byte   labelKeyValue[1]:	0
+	byte   labelKeyValue[2]:	1
+	byte   labelKeyValue[3]:	0
+	short  name:	0
+	byte   namespace:	0
+	short  score:	0
+	bit    important:	0
+	bit    critical:	0
+	short  cpu:	8
+	short  memory:	8
+	byte   labelKeyValue[0]:	0
+	byte   labelKeyValue[1]:	0
+	byte   labelKeyValue[2]:	1
+	byte   labelKeyValue[3]:	0
+	short  name:	0
+	byte   namespace:	0
+	short  score:	0
+	bit    important:	0
+	bit    critical:	0
+	short  cpu:	8
+	short  memory:	8
+	byte   labelKeyValue[0]:	0
+	byte   labelKeyValue[1]:	0
+	byte   labelKeyValue[2]:	1
+	byte   labelKeyValue[3]:	0
+	short  name:	0
+	byte   namespace:	0
+	short  score:	0
+	bit    important:	0
+	bit    critical:	0
+	short  cpu:	8
+	short  memory:	8
+	byte   labelKeyValue[0]:	0
+	byte   labelKeyValue[1]:	0
+	byte   labelKeyValue[2]:	1
+	byte   labelKeyValue[3]:	0
+	bit    init_status:	1
+	bit    first_proc:	1
+	short  time:	453
+	bit    loadChange:	0
+	short  cur_node_in_maintenance:	0
+local vars proc 0 (:init:):
+	short  i:	2
+	short  m:	0
+	bit    flag:	0
+	short  index:	0
+	short  m:	0
+	bit    flag:	0
+	short  index:	0
+local vars proc 1 (deploymentController):
+	short  i:	0
+	short  j:	0
+	short  podSelected:	0
+	short  curD:	0
+	short  batchSize:	0
+	short  remaining:	0
+	short  diff:	0
+	byte   podsOnNode[0]:	0
+	byte   podsOnNode[1]:	0
+	byte   podsOnNode[2]:	0
+	byte   podsOnNode[3]:	0
+	short  numPodDeleted:	0
+	short  cur_max:	0
+	short  m:	0
+	bit    flag:	0
+	short  index:	0
+	short  m:	0
+	short  m:	0
+	short  m:	0
+	bit    flag:	0
+	short  index:	0
+	short  m:	0
+	bit    flag:	0
+	short  index:	0
+	short  oldV:	0
+	short  newV:	0
+	short  batchSize:	0
+	short  remaining:	0
+	short  diff:	0
+	byte   podsOnNode[0]:	0
+	byte   podsOnNode[1]:	0
+	byte   podsOnNode[2]:	0
+	byte   podsOnNode[3]:	0
+	short  numPodDeleted:	0
+	short  cur_max:	0
+	short  m:	0
+	bit    flag:	0
+	short  index:	0
+	short  m:	0
+	short  m:	0
+	short  m:	0
+	bit    flag:	0
+	short  index:	0
+	short  m:	0
+	bit    flag:	0
+	short  index:	0
+	short  batchSize:	0
+	short  remaining:	0
+	short  diff:	0
+	byte   podsOnNode[0]:	0
+	byte   podsOnNode[1]:	0
+	byte   podsOnNode[2]:	0
+	byte   podsOnNode[3]:	0
+	short  numPodDeleted:	0
+	short  cur_max:	0
+	short  m:	0
+	bit    flag:	0
+	short  index:	0
+	short  m:	0
+	short  m:	0
+	short  m:	0
+	bit    flag:	0
+	short  index:	0
+	short  m:	0
+	bit    flag:	0
+	short  index:	0
+	short  batchSize:	0
+	short  remaining:	0
+	short  diff:	0
+	byte   podsOnNode[0]:	0
+	byte   podsOnNode[1]:	0
+	byte   podsOnNode[2]:	0
+	byte   podsOnNode[3]:	0
+	short  numPodDeleted:	0
+	short  cur_max:	0
+	short  m:	0
+	bit    flag:	0
+	short  index:	0
+	short  m:	0
+	short  m:	0
+	short  m:	0
+	bit    flag:	0
+	short  index:	0
+	short  m:	0
+	bit    flag:	0
+	short  index:	0
+	short  batchSize:	0
+	short  remaining:	0
+	short  diff:	0
+	byte   podsOnNode[0]:	0
+	byte   podsOnNode[1]:	0
+	byte   podsOnNode[2]:	0
+	byte   podsOnNode[3]:	0
+	short  numPodDeleted:	0
+	short  cur_max:	0
+	short  m:	0
+	bit    flag:	0
+	short  index:	0
+	short  m:	0
+	short  m:	0
+	short  m:	0
+	bit    flag:	0
+	short  index:	0
+	short  m:	0
+	bit    flag:	0
+	short  index:	0
+local vars proc 2 (scheduler):
+	short  i:	0
+	short  j:	0
+	short  k:	0
+	short  max:	0
+	short  p:	0
+	short  curPod:	0
+	short  selectedNode:	0
+	short  m:	0
+	bit    flag:	0
+	short  m:	0
+	short  m:	0
+	(struct _17_2_2_5_9_24_tpPairToMatchNum)
+	short  a[0]:	0
+	short  a[1]:	0
+	short  a[2]:	0
+	short  a[3]:	0
+	short  a[4]:	0
+	short  a[5]:	0
+	short  a[0]:	0
+	short  a[1]:	0
+	short  a[2]:	0
+	short  a[3]:	0
+	short  a[4]:	0
+	short  a[5]:	0
+	short  a[0]:	0
+	short  a[1]:	0
+	short  a[2]:	0
+	short  a[3]:	0
+	short  a[4]:	0
+	short  a[5]:	0
+	short  a[0]:	0
+	short  a[1]:	0
+	short  a[2]:	0
+	short  a[3]:	0
+	short  a[4]:	0
+	short  a[5]:	0
+	byte   tpKeyToCriticalPaths[0]:	0
+	byte   tpKeyToCriticalPaths[1]:	0
+	byte   tpKeyToCriticalPaths[2]:	0
+	byte   tpKeyToCriticalPaths[3]:	0
+	byte   tpKeyToDomainsNum[0]:	0
+	byte   tpKeyToDomainsNum[1]:	0
+	byte   tpKeyToDomainsNum[2]:	0
+	byte   tpKeyToDomainsNum[3]:	0
+	short  count:	0
+	short  key:	0
+	short  curMin:	0
+	short  key:	0
+	short  minMatchNum:	0
+	short  selfMatchNum:	0
+	bit    flag:	0
+	short  m:	0
+	short  m:	0
+	short  m:	0
+	short  m:	0
+	short  cpuScore:	0
+	short  memScore:	0
+	short  m:	0
+	(struct _17_2_2_5_10_27_topologyPairToPodCounts)
+	short  a[0]:	0
+	short  a[1]:	0
+	short  a[2]:	0
+	short  a[3]:	0
+	short  a[4]:	0
+	short  a[5]:	0
+	short  a[0]:	0
+	short  a[1]:	0
+	short  a[2]:	0
+	short  a[3]:	0
+	short  a[4]:	0
+	short  a[5]:	0
+	short  a[0]:	0
+	short  a[1]:	0
+	short  a[2]:	0
+	short  a[3]:	0
+	short  a[4]:	0
+	short  a[5]:	0
+	short  a[0]:	0
+	short  a[1]:	0
+	short  a[2]:	0
+	short  a[3]:	0
+	short  a[4]:	0
+	short  a[5]:	0
+	short  topoSize[0]:	0
+	short  topoSize[1]:	0
+	short  topoSize[2]:	0
+	short  topoSize[3]:	0
+	short  topologyNormalizingWeight[0]:	0
+	short  topologyNormalizingWeight[1]:	0
+	short  topologyNormalizingWeight[2]:	0
+	short  topologyNormalizingWeight[3]:	0
+	bit    ignoredNode[0]:	0
+	bit    ignoredNode[1]:	0
+	bit    ignoredNode[2]:	0
+	bit    ignoredNode[3]:	0
+	bit    requireAllTopologies:	0
+	short  curValue:	0
+	short  curValue:	2
+	short  count:	0
+	short  curValue:	0
+	short  minScore:	0
+	short  maxScore:	0
+	short  m:	0
+	short  m:	0
+	short  m:	0
+	short  m:	0
+	short  m:	0
+	bit    flag:	0
+	short  index:	0
+	short  m:	0
+	bit    flag:	0
+	short  index:	0
+local vars proc 3 (hpa):
+	short  i:	0
+	short  j:	0
+	short  k:	0
+	short  p:	0
+	short  local_last_time:	453
+	short  curD:	0
+	short  currentReplicas:	0
+	short  desiredReplicas:	0
+	short  rescaleMetric:	0
+	short  replicas:	0
+	short  timestamp:	0
+	short  metric:	0
+	short  replicaCountProposal:	0
+	short  metricNameProposal:	0
+	short  timestampProposal:	0
+	short  metricsTotal:	0
+	short  requestTotal:	0
+	short  totalReplicas:	0
+	short  currentUsage:	0
+	int    temp1:	0
+	int    temp2:	0
+	short  scaleUpLimit:	0
+	short  maximumAllowedReplicas:	0
+	short  minimumAllowedReplicas:	0
+	short  m:	0
+	bit    flag:	0
+	short  index:	0
+local vars proc 4 (nodeController):
+	short  i:	0
+	short  j:	0
+	short  m:	0
+	bit    flag:	0
+	short  index:	0
+local vars proc 5 (kubelet):
+	short  i:	0
+	short  j:	0
+	bit    flag:	0
+	short  selectedNode:	0
+	short  m:	0
+	short  rm:	0
+	short  m:	0
+	bit    flag:	0
+	short  index:	0
+	short  m:	0
+	short  m:	0
+	bit    flag:	0
+	short  index:	0
+	short  m:	0
+	bit    flag:	0
+	short  index:	0
+	short  m:	0
+	bit    flag:	0
+	short  index:	0
+local vars proc 6 (checkBalanceNode):
+	byte   did:	1
+	byte   podNode[0]:	0
+	byte   podNode[1]:	5
+	byte   podNode[2]:	4
+	byte   podNode[3]:	6
+	byte   minNum:	4
+	short  i:	3

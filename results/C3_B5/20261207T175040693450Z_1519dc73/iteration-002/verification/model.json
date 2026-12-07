@@ -1,0 +1,372 @@
+{
+  "setup": {
+    "nodes": [
+      {
+        "id": 1,
+        "name": 1,
+        "cpu": 64,
+        "memory": 64,
+        "cpuLeft": 24,
+        "memLeft": 24,
+        "numPod": 5,
+        "status": 1,
+        "labels": {
+          "zone": 1
+        }
+      },
+      {
+        "id": 2,
+        "name": 2,
+        "cpu": 64,
+        "memory": 64,
+        "cpuLeft": 32,
+        "memLeft": 32,
+        "numPod": 4,
+        "status": 1,
+        "labels": {
+          "zone": 1
+        }
+      },
+      {
+        "id": 3,
+        "name": 3,
+        "cpu": 64,
+        "memory": 64,
+        "cpuLeft": 24,
+        "memLeft": 24,
+        "numPod": 5,
+        "status": 1,
+        "labels": {
+          "zone": 2
+        }
+      }
+    ],
+    "pods": [
+      {
+        "loc": 1,
+        "workloadType": 1,
+        "workloadId": 1,
+        "podTemplateId": 1,
+        "status": 1,
+        "labels": {
+          "app": "beek-workload"
+        },
+        "cpu": 8,
+        "memory": 8,
+        "important": 0,
+        "id": 4
+      },
+      {
+        "loc": 1,
+        "workloadType": 1,
+        "workloadId": 1,
+        "podTemplateId": 1,
+        "status": 1,
+        "labels": {
+          "app": "beek-workload"
+        },
+        "cpu": 8,
+        "memory": 8,
+        "important": 0,
+        "id": 5
+      },
+      {
+        "loc": 1,
+        "workloadType": 1,
+        "workloadId": 1,
+        "podTemplateId": 1,
+        "status": 1,
+        "labels": {
+          "app": "beek-workload"
+        },
+        "cpu": 8,
+        "memory": 8,
+        "important": 0,
+        "id": 6
+      },
+      {
+        "loc": 1,
+        "workloadType": 1,
+        "workloadId": 1,
+        "podTemplateId": 1,
+        "status": 1,
+        "labels": {
+          "app": "beek-workload"
+        },
+        "cpu": 8,
+        "memory": 8,
+        "important": 0,
+        "id": 7
+      },
+      {
+        "loc": 1,
+        "workloadType": 1,
+        "workloadId": 1,
+        "podTemplateId": 1,
+        "status": 1,
+        "labels": {
+          "app": "beek-workload"
+        },
+        "cpu": 8,
+        "memory": 8,
+        "important": 0,
+        "id": 8
+      },
+      {
+        "loc": 2,
+        "workloadType": 1,
+        "workloadId": 1,
+        "podTemplateId": 1,
+        "status": 1,
+        "labels": {
+          "app": "beek-workload"
+        },
+        "cpu": 8,
+        "memory": 8,
+        "important": 0,
+        "id": 9
+      },
+      {
+        "loc": 2,
+        "workloadType": 1,
+        "workloadId": 1,
+        "podTemplateId": 1,
+        "status": 1,
+        "labels": {
+          "app": "beek-workload"
+        },
+        "cpu": 8,
+        "memory": 8,
+        "important": 0,
+        "id": 10
+      },
+      {
+        "loc": 2,
+        "workloadType": 1,
+        "workloadId": 1,
+        "podTemplateId": 1,
+        "status": 1,
+        "labels": {
+          "app": "beek-workload"
+        },
+        "cpu": 8,
+        "memory": 8,
+        "important": 0,
+        "id": 11
+      },
+      {
+        "loc": 2,
+        "workloadType": 1,
+        "workloadId": 1,
+        "podTemplateId": 1,
+        "status": 1,
+        "labels": {
+          "app": "beek-workload"
+        },
+        "cpu": 8,
+        "memory": 8,
+        "important": 0,
+        "id": 12
+      },
+      {
+        "loc": 3,
+        "workloadType": 1,
+        "workloadId": 1,
+        "podTemplateId": 1,
+        "status": 1,
+        "labels": {
+          "app": "beek-workload"
+        },
+        "cpu": 8,
+        "memory": 8,
+        "important": 0,
+        "id": 13
+      },
+      {
+        "loc": 3,
+        "workloadType": 1,
+        "workloadId": 1,
+        "podTemplateId": 1,
+        "status": 1,
+        "labels": {
+          "app": "beek-workload"
+        },
+        "cpu": 8,
+        "memory": 8,
+        "important": 0,
+        "id": 14
+      },
+      {
+        "loc": 3,
+        "workloadType": 1,
+        "workloadId": 1,
+        "podTemplateId": 1,
+        "status": 1,
+        "labels": {
+          "app": "beek-workload"
+        },
+        "cpu": 8,
+        "memory": 8,
+        "important": 0,
+        "id": 15
+      },
+      {
+        "loc": 3,
+        "workloadType": 1,
+        "workloadId": 1,
+        "podTemplateId": 1,
+        "status": 1,
+        "labels": {
+          "app": "beek-workload"
+        },
+        "cpu": 8,
+        "memory": 8,
+        "important": 0,
+        "id": 16
+      },
+      {
+        "loc": 3,
+        "workloadType": 1,
+        "workloadId": 1,
+        "podTemplateId": 1,
+        "status": 1,
+        "labels": {
+          "app": "beek-workload"
+        },
+        "cpu": 8,
+        "memory": 8,
+        "important": 0,
+        "id": 17
+      },
+      {
+        "loc": 4,
+        "workloadType": 1,
+        "workloadId": 1,
+        "podTemplateId": 1,
+        "status": 0,
+        "cpu": 8,
+        "memory": 8,
+        "important": 0,
+        "id": 18
+      }
+    ],
+    "d": [
+      {
+        "id": 19,
+        "name": 19,
+        "status": 1,
+        "curVersion": 0,
+        "replicaSets": [
+          {
+            "id": 20,
+            "deploymentId": 1,
+            "replicas": 14,
+            "specReplicas": 14,
+            "version": 0,
+            "podIds": [
+              1,
+              2,
+              3,
+              4,
+              5,
+              6,
+              7,
+              8,
+              9,
+              10,
+              11,
+              12,
+              13,
+              14
+            ]
+          },
+          {
+            "id": 21,
+            "deploymentId": 1
+          }
+        ],
+        "specReplicas": 14,
+        "replicas": 14,
+        "podTemplateId": 1,
+        "hpaSpec": {
+          "isEnabled": 1,
+          "numMetrics": 1,
+          "metricNames": [
+            0
+          ],
+          "metricTypes": [
+            1
+          ],
+          "metricTargets": [
+            91
+          ],
+          "minReplicas": 14,
+          "maxReplicas": 15
+        }
+      }
+    ],
+    "podTemplates": [
+      {
+        "cpuRequested": 8,
+        "memRequested": 8,
+        "labels": {
+          "app": "beek-workload"
+        },
+        "topoSpreadConstraints": [
+          {
+            "maxSkew": 1,
+            "topologyKey": "hostname",
+            "whenUnsatisfiable": 0,
+            "numMatchedLabel": 1,
+            "labels": {
+              "app": "beek-workload"
+            }
+          },
+          {
+            "maxSkew": 5,
+            "topologyKey": "zone",
+            "whenUnsatisfiable": 0,
+            "numMatchedLabel": 1,
+            "labels": {
+              "app": "beek-workload"
+            }
+          }
+        ],
+        "numTopoSpreadConstraints": 2,
+        "affinityRules": [
+          {
+            "isRequired": 0,
+            "weight": 5,
+            "labels": {
+              "zone": 2
+            }
+          }
+        ],
+        "numRules": 1
+      }
+    ]
+  },
+  "controllers": {
+    "scheduler": {},
+    "hpa": {},
+    "deployment": {}
+  },
+  "events": [
+    {
+      "name": "eventCpuChange",
+      "para": {
+        "targetDeployment": 19
+      },
+      "after_stable": true
+    }
+  ],
+  "intents": [
+    {
+      "name": "checkBalanceNode",
+      "para": {
+        "did": 1,
+        "maxSkew": 1
+      }
+    }
+  ]
+}

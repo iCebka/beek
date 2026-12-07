@@ -1,0 +1,152 @@
+{
+  "schema": "beek.verification-result.v2",
+  "created_at_utc": "2026-12-07T17:49:44.244824+00:00",
+  "run": {
+    "id": "beek_c3_20261207T174942942467Z_bafe7c71_i000",
+    "case": "C3",
+    "iteration": 0,
+    "parent_run_id": null
+  },
+  "verification": {
+    "status": "VIOLATION",
+    "checked_intents": [
+      "pod_always_schedulable"
+    ],
+    "violated_intents": [
+      "pod_always_schedulable"
+    ],
+    "violated_intents_source": "inferred_from_kivi_trace",
+    "failure_count": 1,
+    "pan_errors": 1,
+    "reason": "Confirmed Kivi counterexample and pan error",
+    "model_sha256": "b1d4043f51e1d0e1370283ffb257d0f7ad376b6c536fbfeac29fd2e86259b7ed"
+  },
+  "inputs": {
+    "cluster": {
+      "source_path": "/home/satt/icebka/usfq/thesis/repo/here-beek/examples/C3/cluster.yaml",
+      "snapshot_path": "/home/satt/icebka/usfq/thesis/repo/here-beek/results/C3/20261207T174942942467Z_bafe7c71/iteration-000/verification/input_yamls/cluster.yaml",
+      "sha256": "771dbe1518de4ede7efa13e1d31e3e91b8451bcb0b0e7391c222cc959530ad16"
+    },
+    "deployment": {
+      "source_path": "/home/satt/icebka/usfq/thesis/repo/here-beek/examples/C3/deployment.yaml",
+      "snapshot_path": "/home/satt/icebka/usfq/thesis/repo/here-beek/results/C3/20261207T174942942467Z_bafe7c71/iteration-000/verification/input_yamls/deployment.yaml",
+      "sha256": "d5e6c6716a76e2b563ba768b6c37623ab7be46b854c1301b361b1cf06b1448a8"
+    },
+    "initial_state": {
+      "source_path": "/home/satt/icebka/usfq/thesis/repo/here-beek/examples/C3/initial_state.yaml",
+      "snapshot_path": "/home/satt/icebka/usfq/thesis/repo/here-beek/results/C3/20261207T174942942467Z_bafe7c71/iteration-000/verification/input_yamls/initial_state.yaml",
+      "sha256": "8028fbfa92b52dc152e9241a9bc052ddd6d655b361709e86269a09019903e7aa"
+    },
+    "hpa": {
+      "source_path": "/home/satt/icebka/usfq/thesis/repo/here-beek/examples/C3/hpa.yaml",
+      "snapshot_path": "/home/satt/icebka/usfq/thesis/repo/here-beek/results/C3/20261207T174942942467Z_bafe7c71/iteration-000/verification/input_yamls/hpa.yaml",
+      "sha256": "77ac0c6adf81037864df862eca12bdb58c61a15374d4b42c2fdd5354170b5c1a"
+    },
+    "intents": {
+      "source_path": "/home/satt/icebka/usfq/thesis/repo/here-beek/examples/C3/intents.yaml",
+      "snapshot_path": "/home/satt/icebka/usfq/thesis/repo/here-beek/results/C3/20261207T174942942467Z_bafe7c71/iteration-000/verification/input_yamls/intents.yaml",
+      "sha256": "2ee9a65d86b7a068bf390149847f4e1f26b884fa209231c77709cb9afa966023"
+    },
+    "events": {
+      "source_path": "/home/satt/icebka/usfq/thesis/repo/here-beek/examples/C3/events.yaml",
+      "snapshot_path": "/home/satt/icebka/usfq/thesis/repo/here-beek/results/C3/20261207T174942942467Z_bafe7c71/iteration-000/verification/input_yamls/events.yaml",
+      "sha256": "07f401d477aefb410f1fc4cd1d3220e4797eda048c79aef20cd3d3ef1b9faa9e"
+    }
+  },
+  "repair_parameters": {
+    "hostname_skew": {
+      "original": 1,
+      "current": 1,
+      "domain": [
+        1,
+        2,
+        3,
+        4,
+        5,
+        6
+      ],
+      "binding": {
+        "input": "deployment",
+        "resource": {
+          "kind": "Deployment",
+          "name": "beek-workload"
+        },
+        "collection": "spec.template.spec.topologySpreadConstraints",
+        "match": {
+          "topologyKey": "node"
+        },
+        "field": "maxSkew"
+      },
+      "model_binding": {
+        "collection": "setup.podTemplates[0].topoSpreadConstraints",
+        "match": {
+          "topologyKey": "hostname"
+        },
+        "field": "maxSkew"
+      }
+    },
+    "zone_skew": {
+      "original": 1,
+      "current": 1,
+      "domain": [
+        1,
+        2,
+        3,
+        4,
+        5,
+        6
+      ],
+      "binding": {
+        "input": "deployment",
+        "resource": {
+          "kind": "Deployment",
+          "name": "beek-workload"
+        },
+        "collection": "spec.template.spec.topologySpreadConstraints",
+        "match": {
+          "topologyKey": "zone"
+        },
+        "field": "maxSkew"
+      },
+      "model_binding": {
+        "collection": "setup.podTemplates[0].topoSpreadConstraints",
+        "match": {
+          "topologyKey": "zone"
+        },
+        "field": "maxSkew"
+      }
+    }
+  },
+  "repair_spec": {
+    "schema": "beek.repair-spec.v1",
+    "objective": "min_changes_then_distance",
+    "source_path": "/home/satt/icebka/usfq/thesis/repo/here-beek/examples/C3/repair_spec.yaml",
+    "snapshot_path": "/home/satt/icebka/usfq/thesis/repo/here-beek/results/C3/20261207T174942942467Z_bafe7c71/iteration-000/verification/input_yamls/repair_spec.yaml",
+    "sha256": "c32273d7c4ccea61204550f3ab10abbcf727293b7d7a9fb1af219f23a9ecf951"
+  },
+  "materialization": {
+    "kind": "copy_and_patch_yaml_bindings",
+    "source_snapshots": {
+      "cluster": "/home/satt/icebka/usfq/thesis/repo/here-beek/results/C3/20261207T174942942467Z_bafe7c71/iteration-000/verification/input_yamls/cluster.yaml",
+      "deployment": "/home/satt/icebka/usfq/thesis/repo/here-beek/results/C3/20261207T174942942467Z_bafe7c71/iteration-000/verification/input_yamls/deployment.yaml",
+      "initial_state": "/home/satt/icebka/usfq/thesis/repo/here-beek/results/C3/20261207T174942942467Z_bafe7c71/iteration-000/verification/input_yamls/initial_state.yaml",
+      "hpa": "/home/satt/icebka/usfq/thesis/repo/here-beek/results/C3/20261207T174942942467Z_bafe7c71/iteration-000/verification/input_yamls/hpa.yaml",
+      "intents": "/home/satt/icebka/usfq/thesis/repo/here-beek/results/C3/20261207T174942942467Z_bafe7c71/iteration-000/verification/input_yamls/intents.yaml",
+      "events": "/home/satt/icebka/usfq/thesis/repo/here-beek/results/C3/20261207T174942942467Z_bafe7c71/iteration-000/verification/input_yamls/events.yaml"
+    },
+    "allowed_parameters": [
+      "hostname_skew",
+      "zone_skew"
+    ]
+  },
+  "artifacts": {
+    "model": "/home/satt/icebka/usfq/thesis/repo/here-beek/results/C3/20261207T174942942467Z_bafe7c71/iteration-000/verification/model.json",
+    "stdout": "/home/satt/icebka/usfq/thesis/repo/here-beek/results/C3/20261207T174942942467Z_bafe7c71/iteration-000/verification/kivi.stdout.txt",
+    "promela": "/home/satt/icebka/usfq/thesis/repo/here-beek/results/C3/20261207T174942942467Z_bafe7c71/iteration-000/verification/promela",
+    "kivi_results": "/home/satt/icebka/usfq/thesis/repo/here-beek/results/C3/20261207T174942942467Z_bafe7c71/iteration-000/verification/kivi_results",
+    "spin_generated": "/home/satt/icebka/usfq/thesis/repo/here-beek/results/C3/20261207T174942942467Z_bafe7c71/iteration-000/verification/spin_generated",
+    "raw_trail": "/home/satt/icebka/usfq/thesis/repo/here-beek/results/C3/20261207T174942942467Z_bafe7c71/iteration-000/verification/raw-trail.txt",
+    "native_counterexample": "/home/satt/icebka/usfq/thesis/repo/here-beek/results/C3/20261207T174942942467Z_bafe7c71/iteration-000/verification/counterexample.native.txt",
+    "metadata": "/home/satt/icebka/usfq/thesis/repo/here-beek/results/C3/20261207T174942942467Z_bafe7c71/iteration-000/verification/verification.json"
+  }
+}

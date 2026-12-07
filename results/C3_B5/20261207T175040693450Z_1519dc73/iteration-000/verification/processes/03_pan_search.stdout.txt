@@ -1,0 +1,33 @@
+pan:1: assertion violated 0 (at depth 360)
+pan: wrote main.pml.trail
+
+(Spin Version 6.5.3 -- 3 November 2026)
+Warning: Search not completed
+	+ Partial Order Reduction
+	+ Randomized Transition Ordering
+	+ Randomized Process Ordering
+
+Full statespace search for:
+	never claim         	- (none specified)
+	assertion violations	+
+	acceptance   cycles 	- (not selected)
+	invalid end states	+
+
+State-vector 1252 byte, depth reached 360, errors: 1
+      361 states, stored
+        4 states, matched
+      365 transitions (= stored+matched)
+       24 atomic steps
+hash conflicts:         0 (resolved)
+
+Stats on memory usage (in Megabytes):
+    0.441	equivalent memory usage for states (stored*(State-vector + overhead))
+   14.657	actual memory usage for states
+  128.000	memory used for hash table (-w24)
+    6.867	memory used for DFS stack (-m100000)
+    2.460	memory lost to fragmentation
+  147.073	total actual memory usage
+
+
+
+pan: elapsed time 0 seconds

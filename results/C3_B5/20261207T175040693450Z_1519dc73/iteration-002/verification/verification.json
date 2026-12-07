@@ -1,0 +1,47 @@
+{
+  "schema": "beek.verification-artifacts.v1",
+  "case_id": "beek_c3_b5_20261207T175040693450Z_1519dc73_i002",
+  "metrics": {
+    "verify_fn_wall_time_s": 1.317516563,
+    "subprocess_wall_time_s_by_stage": {
+      "spin": 0.069505202,
+      "gcc": 1.158909599,
+      "pan_search": 0.086964582
+    },
+    "subprocess_count_by_stage": {
+      "spin": 1,
+      "gcc": 1,
+      "pan_search": 1
+    },
+    "artifact_persistence_wall_time_s": 0.008210191,
+    "total_wall_time_s": 1.326157636,
+    "timing_note": "Subprocess wall durations are contained within verify_fn time; do not sum them as independent stages"
+  },
+  "started_at_utc": "2026-12-07T17:50:43.464124+00:00",
+  "finished_at_utc": "2026-12-07T17:50:44.790012+00:00",
+  "model_sha256": "dfb453c76aef468b651a40f427c197a84b5996a303d464db85ffef6d391d92ca",
+  "kivi_root": "/home/satt/icebka/usfq/thesis/repo/here-beek/Kivi",
+  "result": "PASS",
+  "pan_errors": 0,
+  "reason": "Completed pan search with zero errors",
+  "kivi_failure_count": 0,
+  "checked_intents": [
+    "pod_balance_across_node",
+    "pod_always_schedulable"
+  ],
+  "violating_intents_inferred_from_trace": [],
+  "generated_paths": {
+    "pml_dir": "/home/satt/icebka/usfq/thesis/repo/here-beek/Kivi/temp/beek_c3_b5_20261207T175040693450Z_1519dc73_i002/3",
+    "result_dir": "/home/satt/icebka/usfq/thesis/repo/here-beek/Kivi/results/beek_c3_b5_20261207T175040693450Z_1519dc73_i002"
+  },
+  "raw_trail_note": "Reconstructed Kivi-runner-like text; native verifier output is in counterexample.native.txt and failures.json",
+  "files": {
+    "model": "/home/satt/icebka/usfq/thesis/repo/here-beek/results/C3_B5/20261207T175040693450Z_1519dc73/iteration-002/verification/model.json",
+    "stdout": "/home/satt/icebka/usfq/thesis/repo/here-beek/results/C3_B5/20261207T175040693450Z_1519dc73/iteration-002/verification/kivi.stdout.txt",
+    "promela": "/home/satt/icebka/usfq/thesis/repo/here-beek/results/C3_B5/20261207T175040693450Z_1519dc73/iteration-002/verification/promela",
+    "kivi_results": "/home/satt/icebka/usfq/thesis/repo/here-beek/results/C3_B5/20261207T175040693450Z_1519dc73/iteration-002/verification/kivi_results",
+    "spin_generated": "/home/satt/icebka/usfq/thesis/repo/here-beek/results/C3_B5/20261207T175040693450Z_1519dc73/iteration-002/verification/spin_generated",
+    "raw_trail": "/home/satt/icebka/usfq/thesis/repo/here-beek/results/C3_B5/20261207T175040693450Z_1519dc73/iteration-002/verification/raw-trail.txt",
+    "native_counterexample": "/home/satt/icebka/usfq/thesis/repo/here-beek/results/C3_B5/20261207T175040693450Z_1519dc73/iteration-002/verification/counterexample.native.txt"
+  }
+}

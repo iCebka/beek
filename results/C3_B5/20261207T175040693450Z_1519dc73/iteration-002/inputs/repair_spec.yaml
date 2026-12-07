@@ -1,0 +1,41 @@
+schema: beek.repair-spec.v1
+objective: min_changes_then_distance
+parameters:
+  hostname_skew:
+    type: int
+    domain:
+      min: 1
+      max: 6
+    binding:
+      input: deployment
+      resource:
+        kind: Deployment
+        name: beek-workload
+      collection: spec.template.spec.topologySpreadConstraints
+      match:
+        topologyKey: node
+      field: maxSkew
+    model_binding:
+      collection: setup.podTemplates[0].topoSpreadConstraints
+      match:
+        topologyKey: hostname
+      field: maxSkew
+  zone_skew:
+    type: int
+    domain:
+      min: 1
+      max: 6
+    binding:
+      input: deployment
+      resource:
+        kind: Deployment
+        name: beek-workload
+      collection: spec.template.spec.topologySpreadConstraints
+      match:
+        topologyKey: zone
+      field: maxSkew
+    model_binding:
+      collection: setup.podTemplates[0].topoSpreadConstraints
+      match:
+        topologyKey: zone
+      field: maxSkew

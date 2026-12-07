@@ -1,0 +1,35 @@
+[
+  {
+    "stage": "spin",
+    "command": [
+      "/home/satt/icebka/usfq/thesis/repo/here-beek/Kivi/libs/Spin/Src/spin",
+      "-a",
+      "/home/satt/icebka/usfq/thesis/repo/here-beek/Kivi/temp/beek_c3_20261207T174942942467Z_bafe7c71_i001/3/main.pml"
+    ],
+    "success": true,
+    "duration_s": 0.075299698
+  },
+  {
+    "stage": "gcc",
+    "command": [
+      "gcc",
+      "-o",
+      "pan",
+      "pan.c",
+      "-DVECTORSZ=100000",
+      "-DT_RAND",
+      "-DP_RAND"
+    ],
+    "success": true,
+    "duration_s": 1.121759011
+  },
+  {
+    "stage": "pan_search",
+    "command": [
+      "./pan",
+      "-m100000"
+    ],
+    "success": true,
+    "duration_s": 0.071061978
+  }
+]
