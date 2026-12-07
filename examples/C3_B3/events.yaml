@@ -1,0 +1,9 @@
+events:
+- id: cpu-change
+  type: eventCpuChange
+  enabled: true
+  target:
+    kind: Deployment
+    name: beek-workload
+  trigger:
+    after_stable: true

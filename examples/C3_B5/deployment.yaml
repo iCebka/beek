@@ -1,0 +1,37 @@
+apiVersion: apps/v1
+kind: Deployment
+metadata:
+  name: beek-workload
+spec:
+  replicas: 14
+  selector:
+    matchLabels: &id001
+      app: beek-workload
+  template:
+    metadata:
+      labels: *id001
+    spec:
+      containers:
+      - name: workload
+        image: icebka/beek-cpu-workload:0.1.0
+      topologySpreadConstraints:
+      - maxSkew: 1
+        topologyKey: node
+        whenUnsatisfiable: DoNotSchedule
+        labelSelector:
+          matchLabels: *id001
+      - maxSkew: 1
+        topologyKey: zone
+        whenUnsatisfiable: DoNotSchedule
+        labelSelector:
+          matchLabels: *id001
+      affinity:
+        nodeAffinity:
+          preferredDuringSchedulingIgnoredDuringExecution:
+          - weight: 5
+            preference:
+              matchExpressions:
+              - key: zone
+                operator: In
+                values:
+                - B
