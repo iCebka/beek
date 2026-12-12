@@ -25,6 +25,7 @@ The current adapter covers the C3 family: a single Deployment on three workers, 
 
 Beek was developed in the following environment:
 
+
 | Component | Version |
 |---|---|
 | Operating system | Fedora Linux 44 |
@@ -32,7 +33,7 @@ Beek was developed in the following environment:
 | PyYAML | 6.0.4 |
 | Z3 (`z3-solver`) | 5.5.0.0 |
 | Kivi | [`81e6c253`](https://github.com/bingzheliu/Kivi/commit/81e6c253573b0cc41727885948c1240892d1a6e2) |
-| SPIN | 6.5.3 (installed by Kivi) |
+| SPIN | 6.5.3 ([`e21106ff`](https://github.com/nimble-code/Spin/commit/e21106ff7e58afe79275b3ca10179556afa97aa2)) |
 | Git | 2.56.1 |
 | GCC | 16.2.1 |
 | GNU Make | 4.4.1 |
@@ -57,7 +58,8 @@ git clone https://github.com/bingzheliu/Kivi.git Kivi
 
 Kivi's installation script downloads and compiles SPIN.
 
-**Installation note:** Kivi's installer may fail to install its pinned PyYAML version (6.0) on newer Python releases. This does not require intervention if PyYAML was successfully installed in Step 1 and SPIN was compiled.
+**Installation note:** The commands above use the PyYAML already installed in Step 1. If you already ran Kivi's `install.sh`, its attempt to install PyYAML 6.0 can fail on newer Python releases while SPIN still compiles. Run Step 3 to check the installation. If the imports and `spin -V` succeed and the built-in C3 case reports the expected violation, continue with the Beek examples.
+
 
 ### Step 3. Verify the installation
 
@@ -122,6 +124,8 @@ The initial placement is `(2, 1, 2)` across three nodes in zones `(A, A, B)`. Th
 3. Inspect `results/C3/<campaign-id>/campaign-summary.json`. On `PASS`, `verified_candidate` contains the accepted assignment and `final_input_files` points to the six verified YAML snapshots.
 
 The initial configuration is expected to violate `pod_always_schedulable`: no node satisfies both spread constraints for the new replica. A reference repair is `hostname_skew: 1, zone_skew: 2`.
+
+To verify only the original C3 configuration, run `python run_beek.py examples/C3 --budget 0`. This case should record the violation in `iteration-000` and exit with code `1` and campaign status `BUDGET_EXHAUSTED`. Its summary should report one verification and zero repair candidates verified.
 
 A diagram of the described case as follows:
 
