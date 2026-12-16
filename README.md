@@ -46,8 +46,15 @@ Run the following steps from the Beek repository root. No Kubernetes cluster, Do
 ```sh
 python3 -m venv .venv
 source .venv/bin/activate
-python -m pip install -r requirements.txt
+python -m pip install -r requirements-tested.txt
 ```
+Two pinned dependency files are provided:
+
+- `requirements-tested.txt`: dependency versions tested with this standalone distribution of Beek.
+- `requirements-experimental.txt`: core Python dependency versions documented for reproducing the thesis experiments.
+
+The thesis experiments used `z3-solver==5.3.1.0`, whereas this standalone distribution was tested with `z3-solver==5.5.0.0`. Since solver versions may affect candidate selection, particularly when no optimization objective is supplied, experimental reproduction should use the archived source snapshots, configurations and environment described in the [experimental repository](https://github.com/iCebka/beek-experiments)
+.
 
 ### Step 2. Install Kivi
 
