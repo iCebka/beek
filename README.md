@@ -23,8 +23,8 @@ The current adapter covers the C3 family: a single Deployment on three workers, 
 
 ## 1. Installation
 
-Beek was developed in the following environment:
-
+The standalone distribution of Beek was tested with
+the following dependencies and environment:
 
 | Component | Version |
 |---|---|
@@ -402,3 +402,6 @@ Run campaigns sequentially against a Kivi checkout: its verifier uses shared int
 | `beek_materialization.py` | Candidate YAML generation. |
 | `beek_metrics.py` | Timing and search-space metrics. |
 | `run_beek.py` | Command-line wrapper around the existing Python API. |
+| `requirements.txt` | General Python dependencies. |
+| `requirements-tested.txt` | Exact Python dependency versions tested with the standalone distribution. |
+| `requirements-experimental.txt` | Exact core Python dependency versions documented for the thesis experiments. |
