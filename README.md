@@ -386,7 +386,6 @@ Run campaigns sequentially against a Kivi checkout: its verifier uses shared int
 | Repository path | Purpose |
 |---|---|
 | `examples/` | Input YAMLs and repair specifications for the six C3-family cases. |
-| `requirements.txt` | Beek Python dependencies. |
 | `Kivi/` | External verifier checkout, obtained during installation. |
 | `results/` | Generated campaigns (default output location). |
 | `docs/figures/` | Documentation figures. |
@@ -402,6 +401,5 @@ Run campaigns sequentially against a Kivi checkout: its verifier uses shared int
 | `beek_materialization.py` | Candidate YAML generation. |
 | `beek_metrics.py` | Timing and search-space metrics. |
 | `run_beek.py` | Command-line wrapper around the existing Python API. |
-| `requirements.txt` | General Python dependencies. |
 | `requirements-tested.txt` | Exact Python dependency versions tested with the standalone distribution. |
 | `requirements-experimental.txt` | Exact core Python dependency versions documented for the thesis experiments. |
